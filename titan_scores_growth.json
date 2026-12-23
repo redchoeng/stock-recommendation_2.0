@@ -1,14 +1,14 @@
 {
   "NVDA": {
-    "score": 78,
-    "fund_score": 56,
-    "tech_score": 12,
+    "score": 66,
+    "fund_score": 47,
+    "tech_score": 15,
     "price": 134.93,
     "avg_volume": 228369676,
     "market_cap": 3238319882240,
     "sector": "Technology",
     "company_name": "NVIDIA Corporation",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Hold",
     "buy_price": 124.30133382822393,
     "target_price": 180.59454867045085,
     "stop_loss": 118.08626713681274,
@@ -27,19 +27,19 @@
     "fcf_margin_value": 21.4,
     "fcf_score": 7,
     "rs_score": 0,
-    "rs_ratio": -34.8,
+    "rs_ratio": -35.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 42.57270482256105,
+    "rsi_value": 42.572704822558045,
     "ma5": 135.72799987792968,
     "ma20": 138.62001342773436,
     "ma60": 180.59454867045085,
     "ma120": 197.31044839223225,
-    "atr_value": 9.055346670341349,
+    "atr_value": 9.05534667034008,
     "mfi_value": 45.71482279032285,
     "analyst_comment": "ROE 117.4%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 66.1%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +103% \uace0\uc131\uc7a5. FCF Margin 21%\ub85c \uc6b0\uc218\ud55c \ud604\uae08\ud750\ub984. MA20<MA60 \uc5ed\ubc30\uc5f4\ub85c \uc57d\uc138 \ud750\ub984. RSI 43\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 188\uba85 \uc911 168\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $231 (\ud604\uc7ac\uac00 \ub300\ube44 +71% \uc0c1\uc2b9\uc5ec\ub825). \ud558\ub77d \ucd94\uc138\ub85c \ubc18\ub4f1 \uc2e0\ud638 \ud655\uc778 \uc804\uae4c\uc9c0 \uad00\ub9dd \uad8c\uc7a5.",
     "analyst_data": {
@@ -60,18 +60,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "AMD": {
-    "score": 55,
-    "fund_score": 36,
-    "tech_score": 9,
+    "score": 46,
+    "fund_score": 30,
+    "tech_score": 10,
     "price": 475.64,
     "avg_volume": 30074073,
     "market_cap": 787215417344,
     "sector": "Technology",
     "company_name": "Advanced Micro Devices, Inc.",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 402.69000244140625,
     "target_price": 511.64783274332683,
     "stop_loss": 390.60930236816404,
@@ -90,7 +90,7 @@
     "fcf_margin_value": 16.2,
     "fcf_score": 6,
     "rs_score": 0,
-    "rs_ratio": -19.4,
+    "rs_ratio": -19.8,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -123,12 +123,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "INTC": {
-    "score": 35,
-    "fund_score": 14,
-    "tech_score": 11,
+    "score": 32,
+    "fund_score": 12,
+    "tech_score": 10,
     "price": 56.87,
     "avg_volume": 117759569,
     "market_cap": 302264025088,
@@ -153,7 +153,7 @@
     "fcf_margin_value": 1.3,
     "fcf_score": 0,
     "rs_score": 0,
-    "rs_ratio": -50.3,
+    "rs_ratio": -50.7,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -186,18 +186,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "QCOM": {
-    "score": 58,
-    "fund_score": 39,
-    "tech_score": 9,
+    "score": 50,
+    "fund_score": 33,
+    "tech_score": 11,
     "price": 161.79,
     "avg_volume": 12292063,
     "market_cap": 173115293696,
     "sector": "Technology",
     "company_name": "QUALCOMM Incorporated",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 148.30647494459248,
     "target_price": 169.04513778686524,
     "stop_loss": 143.8572806962547,
@@ -216,19 +216,19 @@
     "fcf_margin_value": 21.1,
     "fcf_score": 7,
     "rs_score": 0,
-    "rs_ratio": -11.2,
+    "rs_ratio": -11.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 49.24483027666444,
+    "rsi_value": 49.24483027359328,
     "ma5": 164.20199890136718,
     "ma20": 162.14012298583984,
     "ma60": 169.04513778686524,
     "ma120": 169.94404474894205,
-    "atr_value": 8.213832254512322,
+    "atr_value": 8.213832249978394,
     "mfi_value": 51.40279536033454,
     "analyst_comment": "ROE 52.8%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 20.8%\ub85c \uc548\uc815\uc801. FCF Margin 21%\ub85c \uc6b0\uc218\ud55c \ud604\uae08\ud750\ub984. MA20<MA60 \uc5ed\ubc30\uc5f4\ub85c \uc57d\uc138 \ud750\ub984. RSI 49\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 \ub9e4\uc218 32 / \ubcf4\uc720 70 / \ub9e4\ub3c4 9. \ud3c9\uade0 \ubaa9\ud45c\uac00 $189 (\ud604\uc7ac\uac00 \ub300\ube44 +17% \uc0c1\uc2b9\uc5ec\ub825). \ud558\ub77d \ucd94\uc138\ub85c \ubc18\ub4f1 \uc2e0\ud638 \ud655\uc778 \uc804\uae4c\uc9c0 \uad00\ub9dd \uad8c\uc7a5.",
     "analyst_data": {
@@ -249,18 +249,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "TXN": {
-    "score": 80,
-    "fund_score": 50,
-    "tech_score": 20,
+    "score": 74,
+    "fund_score": 42,
+    "tech_score": 25,
     "price": 291.86,
     "avg_volume": 7783601,
     "market_cap": 266692984832,
     "sector": "Technology",
     "company_name": "Texas Instruments Incorporated",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Buy",
     "buy_price": 287.19808095296224,
     "target_price": 297.6099853515625,
     "stop_loss": 268.51771087646483,
@@ -279,19 +279,19 @@
     "fcf_margin_value": 23.0,
     "fcf_score": 7,
     "rs_score": 3,
-    "rs_ratio": 13.4,
+    "rs_ratio": 13.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 53.17303260816123,
+    "rsi_value": 53.173032608158664,
     "ma5": 290.9859985351562,
     "ma20": 280.4025024414062,
     "ma60": 287.19808095296224,
     "ma120": 280.55625610351564,
-    "atr_value": 13.932368888564406,
+    "atr_value": 13.932368888581436,
     "mfi_value": 66.45058696526243,
     "analyst_comment": "ROE 39.7%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 41.1%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +28% \uc131\uc7a5\uc138. FCF Margin 23%\ub85c \uc6b0\uc218\ud55c \ud604\uae08\ud750\ub984. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 53\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 106\uba85 \uc911 62\uba85 \ub9e4\uc218 \uc758\uacac(Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $342 (\ud604\uc7ac\uac00 \ub300\ube44 +17% \uc0c1\uc2b9\uc5ec\ub825). \ud6a1\ubcf4 \uad6c\uac04 \ud558\ub2e8 \uc811\uadfc \uc911\uc73c\ub85c \uc9c0\uc9c0\uc120 \ud655\uc778 \ud6c4 \ub9e4\uc218 \uac80\ud1a0.",
     "analyst_data": {
@@ -312,18 +312,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "MU": {
-    "score": 78,
-    "fund_score": 57,
-    "tech_score": 11,
+    "score": 64,
+    "fund_score": 48,
+    "tech_score": 13,
     "price": 773.915,
     "avg_volume": 33434742,
     "market_cap": 875030904832,
     "sector": "Technology",
     "company_name": "Micron Technology, Inc.",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Hold",
     "buy_price": 653.8800048828125,
     "target_price": 828.336739095052,
     "stop_loss": 634.2636047363281,
@@ -342,19 +342,19 @@
     "fcf_margin_value": 25.8,
     "fcf_score": 8,
     "rs_score": 0,
-    "rs_ratio": -23.4,
+    "rs_ratio": -23.7,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 51.40616323685426,
+    "rsi_value": 51.40616323708222,
     "ma5": 808.3769897460937,
     "ma20": 729.0692535400391,
     "ma60": 828.336739095052,
     "ma120": 886.220827738444,
-    "atr_value": 61.417754541617775,
+    "atr_value": 61.41775454353579,
     "mfi_value": 60.271423092367115,
     "analyst_comment": "ROE 104.5%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 79.7%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +366% \uace0\uc131\uc7a5. FCF Margin 26%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 51\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 147\uba85 \uc911 134\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $1299 (\ud604\uc7ac\uac00 \ub300\ube44 +68% \uc0c1\uc2b9\uc5ec\ub825). \ud558\ub77d \ucd94\uc138\ub85c \ubc18\ub4f1 \uc2e0\ud638 \ud655\uc778 \uc804\uae4c\uc9c0 \uad00\ub9dd \uad8c\uc7a5.",
     "analyst_data": {
@@ -375,12 +375,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "AVGO": {
-    "score": 91,
-    "fund_score": 60,
-    "tech_score": 21,
+    "score": 82,
+    "fund_score": 50,
+    "tech_score": 27,
     "price": 388.94,
     "avg_volume": 29059117,
     "market_cap": 1860679761920,
@@ -388,7 +388,7 @@
     "company_name": "Broadcom Inc.",
     "verdict": "Strong Buy \u2605",
     "buy_price": 388.94,
-    "target_price": 401.9818974419536,
+    "target_price": 401.98189744195116,
     "stop_loss": 361.7142,
     "strategy": "\u26a0\ufe0f \ud83d\udcc8 \ucd94\uc138\ucd94\uc885(MA20\u2191)(R:R\uc8fc\uc758)",
     "comment": "ROE:46.9%, OPM:51.7%, FCF:31%",
@@ -405,19 +405,19 @@
     "fcf_margin_value": 31.2,
     "fcf_score": 10,
     "rs_score": 5,
-    "rs_ratio": 16.2,
+    "rs_ratio": 15.8,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 64.5419402810778,
+    "rsi_value": 64.54194024802652,
     "ma5": 385.48191528320314,
     "ma20": 340.5311004638672,
     "ma60": 339.52330067952477,
     "ma120": 357.91348724365236,
-    "atr_value": 18.65374004508313,
+    "atr_value": 18.653740042251826,
     "mfi_value": 81.0035369734206,
     "analyst_comment": "ROE 46.9%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 51.7%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +97% \uace0\uc131\uc7a5. FCF Margin 31%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. MA20>MA60 \uc815\ubc30\uc5f4 \uc0c1\ud0dc\ub85c \uc0c1\uc2b9 \ucd94\uc138 \uc9c4\ud589 \uc911. RSI 65\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 150\uba85 \uc911 142\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $502 (\ud604\uc7ac\uac00 \ub300\ube44 +29% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \uc9c0\uc18d \uc911\uc73c\ub85c \ucd94\uc138 \ucd94\uc885 \ub9e4\ub9e4\uac00 \uc720\ud6a8.",
     "analyst_data": {
@@ -438,11 +438,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "MRVL": {
-    "score": 51,
-    "fund_score": 32,
+    "score": 42,
+    "fund_score": 27,
     "tech_score": 9,
     "price": 161.53,
     "avg_volume": 26526249,
@@ -468,19 +468,19 @@
     "fcf_margin_value": 15.0,
     "fcf_score": 5,
     "rs_score": 0,
-    "rs_ratio": -32.6,
+    "rs_ratio": -33.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 50.14030441658333,
+    "rsi_value": 50.14030441658209,
     "ma5": 169.4939971923828,
     "ma20": 152.72349853515624,
     "ma60": 191.7285420735677,
     "ma120": 206.71866976420085,
-    "atr_value": 12.399664986716461,
+    "atr_value": 12.399664986716116,
     "mfi_value": 55.75091975498623,
     "analyst_comment": "ROE 8.6%\ub85c \uc218\uc775\uc131 \ubcf4\ud1b5. \uc601\uc5c5\uc774\uc775\ub960 18.0%\ub85c \uc548\uc815\uc801. \ub9e4\ucd9c YoY +52% \uace0\uc131\uc7a5. FCF Margin 15%\ub85c \uc6b0\uc218\ud55c \ud604\uae08\ud750\ub984. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 50\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 136\uba85 \uc911 121\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $255 (\ud604\uc7ac\uac00 \ub300\ube44 +58% \uc0c1\uc2b9\uc5ec\ub825). \ud558\ub77d \ucd94\uc138\ub85c \ubc18\ub4f1 \uc2e0\ud638 \ud655\uc778 \uc804\uae4c\uc9c0 \uad00\ub9dd \uad8c\uc7a5.",
     "analyst_data": {
@@ -501,18 +501,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ADI": {
-    "score": 72,
-    "fund_score": 49,
-    "tech_score": 13,
+    "score": 62,
+    "fund_score": 41,
+    "tech_score": 16,
     "price": 356.59,
     "avg_volume": 4676887,
     "market_cap": 172117573632,
     "sector": "Technology",
     "company_name": "Analog Devices, Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 353.6054431971223,
     "target_price": 381.02733052571614,
     "stop_loss": 328.8530621733238,
@@ -531,19 +531,19 @@
     "fcf_margin_value": 29.2,
     "fcf_score": 9,
     "rs_score": 1,
-    "rs_ratio": -1.5,
+    "rs_ratio": -1.9,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 49.88335935710233,
+    "rsi_value": 49.88335935708244,
     "ma5": 358.81199340820314,
     "ma20": 345.2342727661133,
     "ma60": 381.02733052571614,
     "ma120": 377.4287401835124,
-    "atr_value": 17.747536946739054,
+    "atr_value": 17.747536946585374,
     "mfi_value": 59.846505610834676,
     "analyst_comment": "ROE 14.8%\ub85c \uc591\ud638\ud55c \uc218\uc775\uc131. \uc601\uc5c5\uc774\uc775\ub960 38.7%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +42% \uace0\uc131\uc7a5. FCF Margin 29%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 50\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 103\uba85 \uc911 92\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $442 (\ud604\uc7ac\uac00 \ub300\ube44 +24% \uc0c1\uc2b9\uc5ec\ub825). \uacfc\uc5f4 \uad6c\uac04\uc73c\ub85c \uc2e0\uaddc \uc9c4\uc785\ubcf4\ub2e4 \uc870\uc815 \ud6c4 \uc7ac\uc9c4\uc785 \uad8c\uc7a5.",
     "analyst_data": {
@@ -564,12 +564,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ON": {
-    "score": 46,
-    "fund_score": 30,
-    "tech_score": 8,
+    "score": 36,
+    "fund_score": 25,
+    "tech_score": 7,
     "price": 68.06,
     "avg_volume": 10508315,
     "market_cap": 26494701568,
@@ -594,7 +594,7 @@
     "fcf_margin_value": 25.3,
     "fcf_score": 8,
     "rs_score": 1,
-    "rs_ratio": -1.9,
+    "rs_ratio": -2.3,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -627,18 +627,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "MPWR": {
-    "score": 76,
-    "fund_score": 46,
-    "tech_score": 20,
+    "score": 71,
+    "fund_score": 39,
+    "tech_score": 25,
     "price": 1418.26,
     "avg_volume": 904563,
     "market_cap": 69165703168,
     "sector": "Technology",
     "company_name": "Monolithic Power Systems, Inc.",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Buy",
     "buy_price": 1418.26,
     "target_price": 1491.6400146484375,
     "stop_loss": 1344.2036912841797,
@@ -657,19 +657,19 @@
     "fcf_margin_value": 13.5,
     "fcf_score": 5,
     "rs_score": 3,
-    "rs_ratio": 11.4,
+    "rs_ratio": 11.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 53.15433780259988,
+    "rsi_value": 53.154337802599805,
     "ma5": 1482.22001953125,
     "ma20": 1357.7815063476562,
     "ma60": 1319.354669189453,
     "ma120": 1313.1273783365884,
-    "atr_value": 95.17934833574029,
+    "atr_value": 95.17934833572106,
     "mfi_value": 63.647518983415544,
     "analyst_comment": "ROE 24.5%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 29.5%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +63% \uace0\uc131\uc7a5. MA20>MA60 \uc815\ubc30\uc5f4 \uc0c1\ud0dc\ub85c \uc0c1\uc2b9 \ucd94\uc138 \uc9c4\ud589 \uc911. RSI 53\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 50\uba85 \uc911 49\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $1831 (\ud604\uc7ac\uac00 \ub300\ube44 +29% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \uc9c0\uc18d \uc911\uc73c\ub85c \ucd94\uc138 \ucd94\uc885 \ub9e4\ub9e4\uac00 \uc720\ud6a8.",
     "analyst_data": {
@@ -690,18 +690,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "MCHP": {
-    "score": 62,
-    "fund_score": 43,
-    "tech_score": 11,
+    "score": 51,
+    "fund_score": 36,
+    "tech_score": 12,
     "price": 66.14,
     "avg_volume": 14465785,
     "market_cap": 35994947584,
     "sector": "Technology",
     "company_name": "Microchip Technology Incorporat",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 56.58000183105469,
     "target_price": 67.60815887451172,
     "stop_loss": 53.83620872445507,
@@ -720,19 +720,19 @@
     "fcf_margin_value": 27.5,
     "fcf_score": 9,
     "rs_score": 0,
-    "rs_ratio": -5.7,
+    "rs_ratio": -6.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 56.3000711627484,
+    "rsi_value": 56.30007116275227,
     "ma5": 63.69599990844726,
     "ma20": 61.02949962615967,
     "ma60": 67.60815887451172,
     "ma120": 72.16262346903483,
-    "atr_value": 3.4375090623623508,
+    "atr_value": 3.4375090623574165,
     "mfi_value": 67.74053596246893,
     "analyst_comment": "ROE 12.6%\ub85c \uc591\ud638\ud55c \uc218\uc775\uc131. \uc601\uc5c5\uc774\uc775\ub960 21.6%\ub85c \uc548\uc815\uc801. \ub9e4\ucd9c YoY +42% \uace0\uc131\uc7a5. FCF Margin 28%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 56\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 78\uba85 \uc911 61\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $84 (\ud604\uc7ac\uac00 \ub300\ube44 +28% \uc0c1\uc2b9\uc5ec\ub825). \ud558\ub77d \ucd94\uc138\ub85c \ubc18\ub4f1 \uc2e0\ud638 \ud655\uc778 \uc804\uae4c\uc9c0 \uad00\ub9dd \uad8c\uc7a5.",
     "analyst_data": {
@@ -753,18 +753,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ASML": {
-    "score": 73,
-    "fund_score": 51,
-    "tech_score": 12,
+    "score": 62,
+    "fund_score": 43,
+    "tech_score": 15,
     "price": 1350.0,
     "avg_volume": 1688215,
     "market_cap": 520313929728,
     "sector": "Technology",
     "company_name": "ASML Holding N.V. - New York Re",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 1245.8699951171875,
     "target_price": 1511.1140197753907,
     "stop_loss": 1208.493895263672,
@@ -783,28 +783,28 @@
     "fcf_margin_value": 26.3,
     "fcf_score": 8,
     "rs_score": 0,
-    "rs_ratio": -16.5,
+    "rs_ratio": -16.9,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 47.63018209950162,
+    "rsi_value": 47.63018210065695,
     "ma5": 1383.7300048828124,
     "ma20": 1330.565985107422,
     "ma60": 1511.1140197753907,
-    "ma120": 1618.2340372721353,
-    "atr_value": 60.65572577775019,
+    "ma120": 1618.2340352376302,
+    "atr_value": 60.65572577814536,
     "mfi_value": 45.13006484618514,
     "analyst_comment": "ROE 65.6%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 38.6%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +55% \uace0\uc131\uc7a5. FCF Margin 26%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 48\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 124\uba85 \uc911 114\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $1970 (\ud604\uc7ac\uac00 \ub300\ube44 +46% \uc0c1\uc2b9\uc5ec\ub825). \ud558\ub77d \ucd94\uc138\ub85c \ubc18\ub4f1 \uc2e0\ud638 \ud655\uc778 \uc804\uae4c\uc9c0 \uad00\ub9dd \uad8c\uc7a5.",
     "analyst_data": {
       "buy_count": 114,
       "hold_count": 7,
       "sell_count": 3,
-      "target_low": 828.30835,
-      "target_mean": 1970.1906,
-      "target_high": 2814.3093,
+      "target_low": 828.04236,
+      "target_mean": 1969.5579,
+      "target_high": 2813.4058,
       "news": [
         {
           "title": "",
@@ -816,18 +816,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "LRCX": {
-    "score": 73,
-    "fund_score": 49,
-    "tech_score": 6,
+    "score": 59,
+    "fund_score": 41,
+    "tech_score": 7,
     "price": 180.08,
     "avg_volume": 12130119,
     "market_cap": 224950697984,
     "sector": "Technology",
     "company_name": "Lam Research Corporation",
-    "verdict": "Buy",
+    "verdict": "Avoid",
     "buy_price": 180.08,
     "target_price": 214.38999938964844,
     "stop_loss": 169.54416759396756,
@@ -846,19 +846,19 @@
     "fcf_margin_value": 17.4,
     "fcf_score": 6,
     "rs_score": 0,
-    "rs_ratio": -36.3,
+    "rs_ratio": -36.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 41.92424957853756,
+    "rsi_value": 41.9242495483295,
     "ma5": 190.58199768066407,
     "ma20": 190.69351043701172,
     "ma60": 235.69800542195637,
-    "ma120": 272.35782318115236,
-    "atr_value": 13.753871941261963,
+    "ma120": 272.3578236897786,
+    "atr_value": 13.753871890378457,
     "mfi_value": 27.774266167459132,
     "analyst_comment": "ROE 70.1%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 37.0%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +54% \uace0\uc131\uc7a5. FCF Margin 17%\ub85c \uc6b0\uc218\ud55c \ud604\uae08\ud750\ub984. MA20<MA60 \uc5ed\ubc30\uc5f4\ub85c \uc57d\uc138 \ud750\ub984. RSI 42\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 103\uba85 \uc911 89\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $327 (\ud604\uc7ac\uac00 \ub300\ube44 +82% \uc0c1\uc2b9\uc5ec\ub825). \uc5ed\ubc1c\uc0c1 \ub9e4\uc218 \uc2dc\uadf8\ub110 \uac10\uc9c0 \u2192 \uc800\uac00 \ub9e4\uc218 \uae30\ud68c\ub85c \ud310\ub2e8.",
     "analyst_data": {
@@ -879,18 +879,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "AMAT": {
-    "score": 62,
-    "fund_score": 44,
-    "tech_score": 8,
+    "score": 50,
+    "fund_score": 37,
+    "tech_score": 9,
     "price": 299.945,
     "avg_volume": 7712403,
     "market_cap": 236094980096,
     "sector": "Technology",
     "company_name": "Applied Materials, Inc.",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 289.95001220703125,
     "target_price": 383.0420852661133,
     "stop_loss": 281.2515118408203,
@@ -909,19 +909,19 @@
     "fcf_margin_value": 7.0,
     "fcf_score": 2,
     "rs_score": 0,
-    "rs_ratio": -31.6,
+    "rs_ratio": -32.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 42.05795737815181,
+    "rsi_value": 42.057957378151734,
     "ma5": 315.48500366210936,
     "ma20": 317.85475158691406,
     "ma60": 383.0420852661133,
     "ma120": 442.8128896077474,
-    "atr_value": 21.448331697927014,
+    "atr_value": 21.448331697927596,
     "mfi_value": 38.600507693122026,
     "analyst_comment": "ROE 43.4%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 32.9%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +53% \uace0\uc131\uc7a5. MA20<MA60 \uc5ed\ubc30\uc5f4\ub85c \uc57d\uc138 \ud750\ub984. RSI 42\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 121\uba85 \uc911 101\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $540 (\ud604\uc7ac\uac00 \ub300\ube44 +80% \uc0c1\uc2b9\uc5ec\ub825).",
     "analyst_data": {
@@ -942,18 +942,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "KLAC": {
-    "score": 71,
-    "fund_score": 50,
-    "tech_score": 11,
+    "score": 59,
+    "fund_score": 42,
+    "tech_score": 13,
     "price": 138.395,
     "avg_volume": 12278501,
     "market_cap": 180323483648,
     "sector": "Technology",
     "company_name": "KLA Corporation",
-    "verdict": "Buy",
+    "verdict": "Avoid",
     "buy_price": 132.64999389648438,
     "target_price": 157.55130449930826,
     "stop_loss": 126.69669574168638,
@@ -972,19 +972,19 @@
     "fcf_margin_value": 19.4,
     "fcf_score": 7,
     "rs_score": 0,
-    "rs_ratio": -20.9,
+    "rs_ratio": -21.3,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 45.72499702400441,
+    "rsi_value": 45.72499702527317,
     "ma5": 146.09300231933594,
     "ma20": 142.72775115966797,
     "ma60": 157.55130449930826,
-    "ma120": 175.75452772776285,
-    "atr_value": 9.385348561639612,
+    "ma120": 175.7545274734497,
+    "atr_value": 9.385348563938846,
     "mfi_value": 51.251109770320795,
     "analyst_comment": "ROE 91.4%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 42.6%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +29% \uc131\uc7a5\uc138. FCF Margin 19%\ub85c \uc6b0\uc218\ud55c \ud604\uae08\ud750\ub984. MA20<MA60 \uc5ed\ubc30\uc5f4\ub85c \uc57d\uc138 \ud750\ub984. RSI 46\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 87\uba85 \uc911 60\uba85 \ub9e4\uc218 \uc758\uacac(Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $207 (\ud604\uc7ac\uac00 \ub300\ube44 +49% \uc0c1\uc2b9\uc5ec\ub825).",
     "analyst_data": {
@@ -1005,12 +1005,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "NXPI": {
-    "score": 87,
-    "fund_score": 54,
-    "tech_score": 23,
+    "score": 81,
+    "fund_score": 45,
+    "tech_score": 29,
     "price": 265.04,
     "avg_volume": 4734166,
     "market_cap": 66804125696,
@@ -1035,19 +1035,19 @@
     "fcf_margin_value": 29.6,
     "fcf_score": 9,
     "rs_score": 5,
-    "rs_ratio": 20.6,
+    "rs_ratio": 20.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 53.60049539555451,
+    "rsi_value": 53.60049539555339,
     "ma5": 267.2800048828125,
     "ma20": 258.47255249023436,
     "ma60": 249.32331085205078,
     "ma120": 245.13531621297201,
-    "atr_value": 13.077990162546202,
+    "atr_value": 13.07799016254504,
     "mfi_value": 54.48336111981337,
     "analyst_comment": "ROE 28.7%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 33.8%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +19% \uc131\uc7a5\uc138. FCF Margin 30%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. MA20>MA60 \uc815\ubc30\uc5f4 \uc0c1\ud0dc\ub85c \uc0c1\uc2b9 \ucd94\uc138 \uc9c4\ud589 \uc911. RSI 54\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 90\uba85 \uc911 64\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $301 (\ud604\uc7ac\uac00 \ub300\ube44 +14% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \uc9c0\uc18d \uc911\uc73c\ub85c \ucd94\uc138 \ucd94\uc885 \ub9e4\ub9e4\uac00 \uc720\ud6a8.",
     "analyst_data": {
@@ -1068,11 +1068,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ENTG": {
-    "score": 49,
-    "fund_score": 33,
+    "score": 40,
+    "fund_score": 28,
     "tech_score": 8,
     "price": 144.72,
     "avg_volume": 3087039,
@@ -1098,19 +1098,19 @@
     "fcf_margin_value": 14.1,
     "fcf_score": 5,
     "rs_score": 1,
-    "rs_ratio": 2.4,
+    "rs_ratio": 2.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 48.74827396235814,
+    "rsi_value": 48.74827396267631,
     "ma5": 154.84200134277344,
     "ma20": 147.13150062561036,
     "ma60": 148.11519292195638,
-    "ma120": 143.90167446136473,
-    "atr_value": 11.419692157649113,
+    "ma120": 143.90167433420817,
+    "atr_value": 11.419692158558183,
     "mfi_value": 32.95258450805812,
     "analyst_comment": "ROE 9.6%\ub85c \uc218\uc775\uc131 \ubcf4\ud1b5. \uc601\uc5c5\uc774\uc775\ub960 18.6%\ub85c \uc548\uc815\uc801. \ub9e4\ucd9c YoY +25% \uc131\uc7a5\uc138. MA20<MA60 \uc5ed\ubc30\uc5f4\ub85c \uc57d\uc138 \ud750\ub984. RSI 49\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 42\uba85 \uc911 34\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $183 (\ud604\uc7ac\uac00 \ub300\ube44 +26% \uc0c1\uc2b9\uc5ec\ub825). \ud6a1\ubcf4 \uad6c\uac04 \ud558\ub2e8 \uc811\uadfc \uc911\uc73c\ub85c \uc9c0\uc9c0\uc120 \ud655\uc778 \ud6c4 \ub9e4\uc218 \uac80\ud1a0.",
     "analyst_data": {
@@ -1131,12 +1131,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "WOLF": {
-    "score": 34,
-    "fund_score": 12,
-    "tech_score": 20,
+    "score": 41,
+    "fund_score": 10,
+    "tech_score": 26,
     "price": 26.96,
     "avg_volume": 3649011,
     "market_cap": 1444567424,
@@ -1161,7 +1161,7 @@
     "fcf_margin_value": 87.8,
     "fcf_score": 10,
     "rs_score": 3,
-    "rs_ratio": 7.5,
+    "rs_ratio": 7.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -1194,11 +1194,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "SWKS": {
-    "score": 22,
-    "fund_score": 7,
+    "score": 21,
+    "fund_score": 6,
     "tech_score": 7,
     "price": 78.83,
     "avg_volume": 4906620,
@@ -1224,19 +1224,19 @@
     "fcf_margin_value": 7.8,
     "fcf_score": 2,
     "rs_score": 0,
-    "rs_ratio": -5.2,
+    "rs_ratio": -5.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 47.74739050117211,
+    "rsi_value": 47.74739050117218,
     "ma5": 79.3520004272461,
     "ma20": 79.82500076293945,
     "ma60": 81.82683397928874,
     "ma120": 75.96300029754639,
-    "atr_value": 3.916551599970801,
+    "atr_value": 3.916551599970808,
     "mfi_value": 63.8906828549606,
     "analyst_comment": "ROE 3.0%\ub85c \uc218\uc775\uc131 \ubcf4\ud1b5. MA20<MA60 \uc5ed\ubc30\uc5f4\ub85c \uc57d\uc138 \ud750\ub984. RSI 48\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 \ub9e4\uc218 7 / \ubcf4\uc720 59 / \ub9e4\ub3c4 7. \ud3c9\uade0 \ubaa9\ud45c\uac00 $80 (\ud604\uc7ac\uac00 \ub300\ube44 +1% \uc0c1\uc2b9\uc5ec\ub825).",
     "analyst_data": {
@@ -1257,12 +1257,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "CRUS": {
-    "score": 51,
-    "fund_score": 39,
-    "tech_score": 10,
+    "score": 42,
+    "fund_score": 33,
+    "tech_score": 11,
     "price": 108.66,
     "avg_volume": 747398,
     "market_cap": 5418010624,
@@ -1287,7 +1287,7 @@
     "fcf_margin_value": 20.1,
     "fcf_score": 7,
     "rs_score": 1,
-    "rs_ratio": -3.5,
+    "rs_ratio": -3.9,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -1320,12 +1320,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "SLAB": {
-    "score": 36,
-    "fund_score": 10,
-    "tech_score": 24,
+    "score": 45,
+    "fund_score": 9,
+    "tech_score": 30,
     "price": 224.31,
     "avg_volume": 411873,
     "market_cap": 7488420864,
@@ -1350,7 +1350,7 @@
     "fcf_margin_value": 3.2,
     "fcf_score": 0,
     "rs_score": 3,
-    "rs_ratio": 6.3,
+    "rs_ratio": 6.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -1383,18 +1383,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "TER": {
-    "score": 64,
-    "fund_score": 48,
-    "tech_score": 8,
+    "score": 52,
+    "fund_score": 40,
+    "tech_score": 10,
     "price": 223.92,
     "avg_volume": 3495973,
     "market_cap": 34959454208,
     "sector": "Technology",
     "company_name": "Teradyne, Inc.",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 211.495654011922,
     "target_price": 286.018014272054,
     "stop_loss": 205.15078439156434,
@@ -1413,19 +1413,19 @@
     "fcf_margin_value": 12.0,
     "fcf_score": 5,
     "rs_score": 0,
-    "rs_ratio": -37.2,
+    "rs_ratio": -37.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 44.57557139599447,
+    "rsi_value": 44.57557137287448,
     "ma5": 241.31999816894532,
     "ma20": 230.9395004272461,
     "ma60": 286.018014272054,
-    "ma120": 326.2282304128011,
-    "atr_value": 18.06611269628051,
+    "ma120": 326.2282299041748,
+    "atr_value": 18.066112685192454,
     "mfi_value": 43.44308395151715,
     "analyst_comment": "ROE 42.7%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 32.5%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +70% \uace0\uc131\uc7a5. MA20<MA60 \uc5ed\ubc30\uc5f4\ub85c \uc57d\uc138 \ud750\ub984. RSI 45\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 52\uba85 \uc911 39\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $377 (\ud604\uc7ac\uac00 \ub300\ube44 +68% \uc0c1\uc2b9\uc5ec\ub825). \ud558\ub77d \ucd94\uc138\ub85c \ubc18\ub4f1 \uc2e0\ud638 \ud655\uc778 \uc804\uae4c\uc9c0 \uad00\ub9dd \uad8c\uc7a5.",
     "analyst_data": {
@@ -1446,11 +1446,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ONTO": {
-    "score": 41,
-    "fund_score": 32,
+    "score": 31,
+    "fund_score": 27,
     "tech_score": 4,
     "price": 168.99,
     "avg_volume": 1013838,
@@ -1476,7 +1476,7 @@
     "fcf_margin_value": 12.5,
     "fcf_score": 5,
     "rs_score": 0,
-    "rs_ratio": -34.6,
+    "rs_ratio": -35.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -1509,21 +1509,21 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "MSFT": {
-    "score": 69,
-    "fund_score": 43,
-    "tech_score": 16,
+    "score": 59,
+    "fund_score": 36,
+    "tech_score": 17,
     "price": 458.91,
     "avg_volume": 26391350,
     "market_cap": 3407954837504,
     "sector": "Technology",
     "company_name": "Microsoft Corporation",
-    "verdict": "Buy",
-    "buy_price": 414.72098861140626,
+    "verdict": "Avoid",
+    "buy_price": 414.72098861140574,
     "target_price": 502.17835388183596,
-    "stop_loss": 393.9849391808359,
+    "stop_loss": 393.98493918083545,
     "strategy": "\ud83d\udd04 \ubc18\ub4f1\ub300\uae30(BB\ud558\ub2e8)",
     "comment": "ROE:34.2%, OPM:47.1%, ADX:26",
     "contrarian_adjustment": 0,
@@ -1539,19 +1539,19 @@
     "fcf_margin_value": 0.9,
     "fcf_score": 0,
     "rs_score": 1,
-    "rs_ratio": -2.6,
+    "rs_ratio": -3.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 46.155635061648525,
+    "rsi_value": 46.1556350626431,
     "ma5": 446.2620056152344,
     "ma20": 459.5925033569336,
     "ma60": 502.17835388183596,
-    "ma120": 482.09188690185545,
-    "atr_value": 14.754462350151824,
+    "ma120": 482.09188791910805,
+    "atr_value": 14.75446234634164,
     "mfi_value": 43.30340295393968,
     "analyst_comment": "ROE 34.2%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 47.1%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +19% \uc131\uc7a5\uc138. MA20<MA60 \uc5ed\ubc30\uc5f4\ub85c \uc57d\uc138 \ud750\ub984. RSI 46\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 171\uba85 \uc911 161\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $634 (\ud604\uc7ac\uac00 \ub300\ube44 +38% \uc0c1\uc2b9\uc5ec\ub825). \ud558\ub77d \ucd94\uc138\ub85c \ubc18\ub4f1 \uc2e0\ud638 \ud655\uc778 \uc804\uae4c\uc9c0 \uad00\ub9dd \uad8c\uc7a5.",
     "analyst_data": {
@@ -1572,18 +1572,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ORCL": {
-    "score": 62,
-    "fund_score": 42,
-    "tech_score": 10,
+    "score": 51,
+    "fund_score": 35,
+    "tech_score": 11,
     "price": 118.06,
     "avg_volume": 36966277,
     "market_cap": 370643107840,
     "sector": "Technology",
     "company_name": "Oracle Corporation",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 109.20999908447266,
     "target_price": 121.25192858378092,
     "stop_loss": 101.56529914855957,
@@ -1602,19 +1602,19 @@
     "fcf_margin_value": -69.2,
     "fcf_score": 0,
     "rs_score": 0,
-    "rs_ratio": -10.1,
+    "rs_ratio": -10.4,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 56.387399951063045,
+    "rsi_value": 56.38739995109772,
     "ma5": 118.38600006103516,
     "ma20": 106.83500022888184,
     "ma60": 121.25192858378092,
-    "ma120": 130.9473273595174,
-    "atr_value": 6.749880506911361,
+    "ma120": 130.947327486674,
+    "atr_value": 6.749880506703957,
     "mfi_value": 71.52996787156569,
     "analyst_comment": "ROE 31.6%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 35.3%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +38% \uace0\uc131\uc7a5. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 56\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 128\uba85 \uc911 106\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $204 (\ud604\uc7ac\uac00 \ub300\ube44 +73% \uc0c1\uc2b9\uc5ec\ub825). \ud558\ub77d \ucd94\uc138\ub85c \ubc18\ub4f1 \uc2e0\ud638 \ud655\uc778 \uc804\uae4c\uc9c0 \uad00\ub9dd \uad8c\uc7a5.",
     "analyst_data": {
@@ -1635,18 +1635,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "CRM": {
-    "score": 68,
-    "fund_score": 46,
+    "score": 54,
+    "fund_score": 39,
     "tech_score": 2,
     "price": 154.69,
     "avg_volume": 8629034,
     "market_cap": 123133239296,
     "sector": "Technology",
     "company_name": "Salesforce, Inc.",
-    "verdict": "Buy",
+    "verdict": "Avoid",
     "buy_price": 154.69,
     "target_price": 199.82757599458316,
     "stop_loss": 143.8617,
@@ -1665,19 +1665,19 @@
     "fcf_margin_value": 37.9,
     "fcf_score": 10,
     "rs_score": 0,
-    "rs_ratio": -29.9,
+    "rs_ratio": -30.3,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 23.041591409400453,
+    "rsi_value": 23.041591267459566,
     "ma5": 156.65400390625,
     "ma20": 175.28737411499023,
     "ma60": 208.28368174235027,
-    "ma120": 207.17607485453289,
-    "atr_value": 7.2173704246069095,
+    "ma120": 207.17607447306315,
+    "atr_value": 7.217370393150082,
     "mfi_value": 22.763189714641058,
     "analyst_comment": "ROE 19.0%\ub85c \uc591\ud638\ud55c \uc218\uc775\uc131. \uc601\uc5c5\uc774\uc775\ub960 21.5%\ub85c \uc548\uc815\uc801. \ub9e4\ucd9c YoY +13% \uc131\uc7a5\uc138. FCF Margin 38%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. MA20<MA60 \uc5ed\ubc30\uc5f4\ub85c \uc57d\uc138 \ud750\ub984. RSI 23\uc73c\ub85c \uacfc\ub9e4\ub3c4 \uc601\uc5ed \u2192 \ubc18\ub4f1 \uac00\ub2a5\uc131. \uc6d4\uac00 167\uba85 \uc911 119\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $245 (\ud604\uc7ac\uac00 \ub300\ube44 +58% \uc0c1\uc2b9\uc5ec\ub825). \uc5ed\ubc1c\uc0c1 \ub9e4\uc218 \uc2dc\uadf8\ub110 \uac10\uc9c0 \u2192 \uc800\uac00 \ub9e4\uc218 \uae30\ud68c\ub85c \ud310\ub2e8.",
     "analyst_data": {
@@ -1698,18 +1698,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ADBE": {
-    "score": 57,
-    "fund_score": 40,
-    "tech_score": 9,
+    "score": 48,
+    "fund_score": 34,
+    "tech_score": 11,
     "price": 205.89,
     "avg_volume": 4669692,
     "market_cap": 80132390912,
     "sector": "Technology",
     "company_name": "Adobe Inc.",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 191.48271780746796,
     "target_price": 233.09899927775066,
     "stop_loss": 181.90858191709455,
@@ -1728,7 +1728,7 @@
     "fcf_margin_value": null,
     "fcf_score": 0,
     "rs_score": 0,
-    "rs_ratio": -8.8,
+    "rs_ratio": -9.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -1761,21 +1761,21 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "INTU": {
-    "score": 80,
-    "fund_score": 54,
-    "tech_score": 16,
+    "score": 69,
+    "fund_score": 45,
+    "tech_score": 19,
     "price": 278.02,
     "avg_volume": 3602814,
     "market_cap": 73249751040,
     "sector": "Technology",
     "company_name": "Intuit Inc.",
-    "verdict": "Strong Buy \u2605",
-    "buy_price": 268.20077336019096,
+    "verdict": "Hold",
+    "buy_price": 268.2007733601219,
     "target_price": 305.30567626953126,
-    "stop_loss": 260.15475015938523,
+    "stop_loss": 260.1547501593182,
     "strategy": "\ud83d\udcc9 \ub20c\ub9bc\ub9e4\uc218(BB\ud558\ub2e8)",
     "comment": "ROE:25.6%, OPM:29.8%, FCF:32%",
     "contrarian_adjustment": 0,
@@ -1791,19 +1791,19 @@
     "fcf_margin_value": 31.6,
     "fcf_score": 10,
     "rs_score": 3,
-    "rs_ratio": 5.8,
+    "rs_ratio": 5.4,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 42.57922794909467,
+    "rsi_value": 42.579227949094474,
     "ma5": 275.23200073242185,
     "ma20": 275.81300048828126,
     "ma60": 305.30567626953126,
     "ma120": 310.40601552327473,
-    "atr_value": 10.85948770310972,
+    "atr_value": 10.859487703109616,
     "mfi_value": 58.44302087526303,
     "analyst_comment": "ROE 25.6%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 29.8%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +12% \uc131\uc7a5\uc138. FCF Margin 32%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 43\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 103\uba85 \uc911 59\uba85 \ub9e4\uc218 \uc758\uacac(Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $356 (\ud604\uc7ac\uac00 \ub300\ube44 +28% \uc0c1\uc2b9\uc5ec\ub825).",
     "analyst_data": {
@@ -1824,18 +1824,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "NOW": {
-    "score": 58,
-    "fund_score": 39,
-    "tech_score": 9,
+    "score": 48,
+    "fund_score": 33,
+    "tech_score": 10,
     "price": 78.9,
     "avg_volume": 17102434,
     "market_cap": 81891655680,
     "sector": "Technology",
     "company_name": "ServiceNow, Inc.",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 72.1622384748612,
     "target_price": 110.73300031026204,
     "stop_loss": 68.55412655111813,
@@ -1854,7 +1854,7 @@
     "fcf_margin_value": 37.3,
     "fcf_score": 10,
     "rs_score": 0,
-    "rs_ratio": -37.7,
+    "rs_ratio": -38.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -1887,11 +1887,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "SNOW": {
-    "score": 50,
-    "fund_score": 34,
+    "score": 40,
+    "fund_score": 29,
     "tech_score": 6,
     "price": 294.59,
     "avg_volume": 5286285,
@@ -1917,7 +1917,7 @@
     "fcf_margin_value": 28.3,
     "fcf_score": 9,
     "rs_score": 0,
-    "rs_ratio": -6.8,
+    "rs_ratio": -7.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -1950,18 +1950,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "WDAY": {
-    "score": 57,
-    "fund_score": 40,
-    "tech_score": 9,
+    "score": 48,
+    "fund_score": 34,
+    "tech_score": 11,
     "price": 165.3,
     "avg_volume": 2274033,
     "market_cap": 39341400064,
     "sector": "Technology",
     "company_name": "Workday, Inc.",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 156.78784834303906,
     "target_price": 185.0363342285156,
     "stop_loss": 148.9484559258871,
@@ -1980,7 +1980,7 @@
     "fcf_margin_value": 30.6,
     "fcf_score": 10,
     "rs_score": 0,
-    "rs_ratio": -8.4,
+    "rs_ratio": -8.8,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2013,12 +2013,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "TEAM": {
-    "score": 44,
-    "fund_score": 28,
-    "tech_score": 8,
+    "score": 36,
+    "fund_score": 24,
+    "tech_score": 7,
     "price": 127.43,
     "avg_volume": 3019149,
     "market_cap": 32093624320,
@@ -2043,7 +2043,7 @@
     "fcf_margin_value": 28.9,
     "fcf_score": 9,
     "rs_score": 0,
-    "rs_ratio": -28.8,
+    "rs_ratio": -29.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2076,11 +2076,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "DDOG": {
-    "score": 40,
-    "fund_score": 24,
+    "score": 34,
+    "fund_score": 20,
     "tech_score": 8,
     "price": 196.45,
     "avg_volume": 4583128,
@@ -2106,7 +2106,7 @@
     "fcf_margin_value": 24.9,
     "fcf_score": 8,
     "rs_score": 0,
-    "rs_ratio": -18.5,
+    "rs_ratio": -18.9,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2139,18 +2139,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ADSK": {
-    "score": 69,
-    "fund_score": 50,
-    "tech_score": 11,
+    "score": 57,
+    "fund_score": 42,
+    "tech_score": 13,
     "price": 220.12,
     "avg_volume": 1971696,
     "market_cap": 45784961024,
     "sector": "Technology",
     "company_name": "Autodesk, Inc.",
-    "verdict": "Buy",
+    "verdict": "Avoid",
     "buy_price": 209.333585811507,
     "target_price": 240.89433364868165,
     "stop_loss": 198.86690652093162,
@@ -2169,7 +2169,7 @@
     "fcf_margin_value": 39.3,
     "fcf_score": 10,
     "rs_score": 3,
-    "rs_ratio": 9.2,
+    "rs_ratio": 8.8,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2202,18 +2202,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "CDNS": {
-    "score": 75,
-    "fund_score": 49,
-    "tech_score": 10,
+    "score": 63,
+    "fund_score": 41,
+    "tech_score": 12,
     "price": 277.71,
     "avg_volume": 2336209,
     "market_cap": 76197789696,
     "sector": "Technology",
     "company_name": "Cadence Design Systems, Inc.",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Hold",
     "buy_price": 282.24563073770173,
     "target_price": 314.5,
     "stop_loss": 262.4884365860626,
@@ -2232,7 +2232,7 @@
     "fcf_margin_value": 28.5,
     "fcf_score": 9,
     "rs_score": 0,
-    "rs_ratio": -8.7,
+    "rs_ratio": -9.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2265,12 +2265,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "SNPS": {
-    "score": 46,
-    "fund_score": 26,
-    "tech_score": 12,
+    "score": 39,
+    "fund_score": 22,
+    "tech_score": 11,
     "price": 422.1,
     "avg_volume": 2223468,
     "market_cap": 80320888832,
@@ -2295,7 +2295,7 @@
     "fcf_margin_value": 35.5,
     "fcf_score": 10,
     "rs_score": 1,
-    "rs_ratio": 4.3,
+    "rs_ratio": 4.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2328,12 +2328,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "PANW": {
-    "score": 50,
-    "fund_score": 24,
-    "tech_score": 19,
+    "score": 52,
+    "fund_score": 20,
+    "tech_score": 24,
     "price": 492.88,
     "avg_volume": 7174369,
     "market_cap": 404654489600,
@@ -2358,7 +2358,7 @@
     "fcf_margin_value": 36.0,
     "fcf_score": 10,
     "rs_score": 5,
-    "rs_ratio": 31.4,
+    "rs_ratio": 31.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2391,12 +2391,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "CRWD": {
-    "score": 52,
-    "fund_score": 24,
-    "tech_score": 18,
+    "score": 54,
+    "fund_score": 20,
+    "tech_score": 23,
     "price": 253.46,
     "avg_volume": 10621512,
     "market_cap": 261215010816,
@@ -2421,7 +2421,7 @@
     "fcf_margin_value": 36.2,
     "fcf_score": 10,
     "rs_score": 1,
-    "rs_ratio": 2.6,
+    "rs_ratio": 2.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2454,12 +2454,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ZS": {
-    "score": 49,
-    "fund_score": 21,
-    "tech_score": 20,
+    "score": 52,
+    "fund_score": 18,
+    "tech_score": 25,
     "price": 282.74,
     "avg_volume": 3037468,
     "market_cap": 46405746688,
@@ -2484,7 +2484,7 @@
     "fcf_margin_value": 30.7,
     "fcf_score": 10,
     "rs_score": 5,
-    "rs_ratio": 36.7,
+    "rs_ratio": 36.4,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2517,18 +2517,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "FTNT": {
-    "score": 78,
-    "fund_score": 51,
-    "tech_score": 20,
+    "score": 70,
+    "fund_score": 43,
+    "tech_score": 24,
     "price": 196.73,
     "avg_volume": 5540676,
     "market_cap": 144539451392,
     "sector": "Technology",
     "company_name": "Fortinet, Inc.",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Buy",
     "buy_price": 177.90735727548375,
     "target_price": 197.1300048828125,
     "stop_loss": 165.4538422661999,
@@ -2546,8 +2546,8 @@
     "peg_value": 1.78,
     "fcf_margin_value": 31.6,
     "fcf_score": 10,
-    "rs_score": 5,
-    "rs_ratio": 15.1,
+    "rs_score": 3,
+    "rs_ratio": 14.7,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2580,12 +2580,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "NET": {
-    "score": 62,
-    "fund_score": 34,
-    "tech_score": 18,
+    "score": 61,
+    "fund_score": 29,
+    "tech_score": 23,
     "price": 388.59,
     "avg_volume": 4458636,
     "market_cap": 139267653632,
@@ -2610,7 +2610,7 @@
     "fcf_margin_value": 29.3,
     "fcf_score": 9,
     "rs_score": 3,
-    "rs_ratio": 13.3,
+    "rs_ratio": 12.9,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2643,12 +2643,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "MDB": {
-    "score": 38,
-    "fund_score": 19,
-    "tech_score": 11,
+    "score": 33,
+    "fund_score": 16,
+    "tech_score": 10,
     "price": 282.55,
     "avg_volume": 2220560,
     "market_cap": 22747803648,
@@ -2673,7 +2673,7 @@
     "fcf_margin_value": 21.4,
     "fcf_score": 7,
     "rs_score": 0,
-    "rs_ratio": -27.9,
+    "rs_ratio": -28.3,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2706,12 +2706,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ESTC": {
-    "score": 48,
-    "fund_score": 36,
-    "tech_score": 7,
+    "score": 39,
+    "fund_score": 30,
+    "tech_score": 8,
     "price": 78.82,
     "avg_volume": 2164314,
     "market_cap": 8331218944,
@@ -2736,7 +2736,7 @@
     "fcf_margin_value": 26.6,
     "fcf_score": 8,
     "rs_score": 0,
-    "rs_ratio": -8.6,
+    "rs_ratio": -9.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2769,12 +2769,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "GTLB": {
-    "score": 50,
-    "fund_score": 20,
-    "tech_score": 25,
+    "score": 55,
+    "fund_score": 17,
+    "tech_score": 30,
     "price": 53.6,
     "avg_volume": 3758474,
     "market_cap": 8913679360,
@@ -2798,8 +2798,8 @@
     "peg_value": null,
     "fcf_margin_value": 29.4,
     "fcf_score": 9,
-    "rs_score": 5,
-    "rs_ratio": 15.3,
+    "rs_score": 3,
+    "rs_ratio": 14.9,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2832,11 +2832,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "DOCN": {
-    "score": 36,
-    "fund_score": 22,
+    "score": 31,
+    "fund_score": 19,
     "tech_score": 9,
     "price": 81.76,
     "avg_volume": 2927004,
@@ -2862,7 +2862,7 @@
     "fcf_margin_value": 8.0,
     "fcf_score": 3,
     "rs_score": 0,
-    "rs_ratio": -37.2,
+    "rs_ratio": -37.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2895,11 +2895,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "DBX": {
-    "score": 41,
-    "fund_score": 28,
+    "score": 34,
+    "fund_score": 24,
     "tech_score": 8,
     "price": 35.45,
     "avg_volume": 4717223,
@@ -2925,7 +2925,7 @@
     "fcf_margin_value": 29.9,
     "fcf_score": 9,
     "rs_score": 3,
-    "rs_ratio": 13.6,
+    "rs_ratio": 13.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -2958,18 +2958,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "BOX": {
-    "score": 66,
-    "fund_score": 42,
-    "tech_score": 19,
+    "score": 58,
+    "fund_score": 35,
+    "tech_score": 21,
     "price": 45.91,
     "avg_volume": 2717865,
     "market_cap": 6345381888,
     "sector": "Technology",
     "company_name": "Box, Inc.",
-    "verdict": "Buy",
+    "verdict": "Avoid",
     "buy_price": 46.69799976348877,
     "target_price": 51.09000015258789,
     "stop_loss": 43.8075,
@@ -2988,7 +2988,7 @@
     "fcf_margin_value": 30.5,
     "fcf_score": 9,
     "rs_score": 5,
-    "rs_ratio": 47.1,
+    "rs_ratio": 46.7,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3021,12 +3021,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "SHOP": {
     "score": 71,
-    "fund_score": 37,
-    "tech_score": 24,
+    "fund_score": 31,
+    "tech_score": 30,
     "price": 176.01,
     "avg_volume": 11109582,
     "market_cap": 226440724480,
@@ -3051,7 +3051,7 @@
     "fcf_margin_value": 11.6,
     "fcf_score": 4,
     "rs_score": 5,
-    "rs_ratio": 26.3,
+    "rs_ratio": 25.9,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3084,12 +3084,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "HUBS": {
-    "score": 40,
-    "fund_score": 31,
-    "tech_score": 1,
+    "score": 31,
+    "fund_score": 26,
+    "tech_score": 2,
     "price": 158.67,
     "avg_volume": 1351315,
     "market_cap": 7748880896,
@@ -3114,7 +3114,7 @@
     "fcf_margin_value": 18.2,
     "fcf_score": 6,
     "rs_score": 0,
-    "rs_ratio": -23.4,
+    "rs_ratio": -23.8,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3147,18 +3147,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ZM": {
-    "score": 59,
-    "fund_score": 46,
-    "tech_score": 8,
+    "score": 47,
+    "fund_score": 39,
+    "tech_score": 9,
     "price": 87.83,
     "avg_volume": 3244488,
     "market_cap": 25434460160,
     "sector": "Technology",
     "company_name": "Zoom Communications, Inc.",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 87.48603566421379,
     "target_price": 92.23936958312989,
     "stop_loss": 84.86145459428737,
@@ -3177,7 +3177,7 @@
     "fcf_margin_value": 36.2,
     "fcf_score": 10,
     "rs_score": 1,
-    "rs_ratio": 2.5,
+    "rs_ratio": 2.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3210,18 +3210,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "DOCU": {
-    "score": 64,
-    "fund_score": 43,
-    "tech_score": 16,
+    "score": 54,
+    "fund_score": 36,
+    "tech_score": 17,
     "price": 80.69,
     "avg_volume": 2814917,
     "market_cap": 14949608448,
     "sector": "Technology",
     "company_name": "DocuSign, Inc.",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 81.44799995422363,
     "target_price": 85.9000015258789,
     "stop_loss": 75.74663995742799,
@@ -3240,7 +3240,7 @@
     "fcf_margin_value": 39.3,
     "fcf_score": 10,
     "rs_score": 5,
-    "rs_ratio": 22.0,
+    "rs_ratio": 21.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3273,12 +3273,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "APPN": {
-    "score": 33,
-    "fund_score": 16,
-    "tech_score": 15,
+    "score": 30,
+    "fund_score": 14,
+    "tech_score": 14,
     "price": 56.92,
     "avg_volume": 949668,
     "market_cap": 4063142656,
@@ -3303,7 +3303,7 @@
     "fcf_margin_value": 9.3,
     "fcf_score": 4,
     "rs_score": 5,
-    "rs_ratio": 56.4,
+    "rs_ratio": 56.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3336,12 +3336,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "OKTA": {
-    "score": 59,
-    "fund_score": 27,
-    "tech_score": 24,
+    "score": 62,
+    "fund_score": 23,
+    "tech_score": 30,
     "price": 225.95,
     "avg_volume": 4148849,
     "market_cap": 39533281280,
@@ -3366,7 +3366,7 @@
     "fcf_margin_value": 32.7,
     "fcf_score": 10,
     "rs_score": 3,
-    "rs_ratio": 14.4,
+    "rs_ratio": 14.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3399,12 +3399,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "VRNS": {
-    "score": 33,
-    "fund_score": 16,
-    "tech_score": 12,
+    "score": 29,
+    "fund_score": 14,
+    "tech_score": 11,
     "price": 49.63,
     "avg_volume": 4113855,
     "market_cap": 5722268160,
@@ -3429,7 +3429,7 @@
     "fcf_margin_value": 22.1,
     "fcf_score": 7,
     "rs_score": 3,
-    "rs_ratio": 8.5,
+    "rs_ratio": 8.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3462,18 +3462,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "QLYS": {
-    "score": 73,
-    "fund_score": 50,
-    "tech_score": 18,
+    "score": 65,
+    "fund_score": 42,
+    "tech_score": 22,
     "price": 232.23,
     "avg_volume": 812406,
     "market_cap": 8107013632,
     "sector": "Technology",
     "company_name": "Qualys, Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 232.23,
     "target_price": 258.27037470029416,
     "stop_loss": 223.69297590637206,
@@ -3492,7 +3492,7 @@
     "fcf_margin_value": 35.4,
     "fcf_score": 10,
     "rs_score": 5,
-    "rs_ratio": 32.0,
+    "rs_ratio": 31.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3525,12 +3525,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "RPD": {
-    "score": 35,
-    "fund_score": 12,
-    "tech_score": 21,
+    "score": 42,
+    "fund_score": 10,
+    "tech_score": 27,
     "price": 20.19,
     "avg_volume": 1922784,
     "market_cap": 1383737216,
@@ -3555,7 +3555,7 @@
     "fcf_margin_value": 16.4,
     "fcf_score": 6,
     "rs_score": 5,
-    "rs_ratio": 62.1,
+    "rs_ratio": 61.8,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3588,12 +3588,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "TENB": {
-    "score": 41,
-    "fund_score": 22,
-    "tech_score": 14,
+    "score": 36,
+    "fund_score": 19,
+    "tech_score": 13,
     "price": 54.62,
     "avg_volume": 3528761,
     "market_cap": 5708206080,
@@ -3618,7 +3618,7 @@
     "fcf_margin_value": 25.0,
     "fcf_score": 8,
     "rs_score": 5,
-    "rs_ratio": 57.2,
+    "rs_ratio": 56.9,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3651,12 +3651,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "S": {
-    "score": 44,
-    "fund_score": 19,
-    "tech_score": 20,
+    "score": 49,
+    "fund_score": 16,
+    "tech_score": 26,
     "price": 34.02,
     "avg_volume": 12073795,
     "market_cap": 11802102784,
@@ -3681,7 +3681,7 @@
     "fcf_margin_value": 26.0,
     "fcf_score": 8,
     "rs_score": 5,
-    "rs_ratio": 46.9,
+    "rs_ratio": 46.5,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3714,18 +3714,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "CHKP": {
-    "score": 60,
-    "fund_score": 39,
-    "tech_score": 16,
+    "score": 53,
+    "fund_score": 33,
+    "tech_score": 18,
     "price": 178.88,
     "avg_volume": 1356806,
     "market_cap": 18263760896,
     "sector": "Technology",
     "company_name": "Check Point Software Technologi",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 178.88,
     "target_price": 185.99000549316406,
     "stop_loss": 169.5716551208496,
@@ -3744,7 +3744,7 @@
     "fcf_margin_value": 26.0,
     "fcf_score": 8,
     "rs_score": 5,
-    "rs_ratio": 36.3,
+    "rs_ratio": 35.9,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3777,11 +3777,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "BILL": {
     "score": 27,
-    "fund_score": 10,
+    "fund_score": 9,
     "tech_score": 12,
     "price": 61.66,
     "avg_volume": 2918998,
@@ -3807,7 +3807,7 @@
     "fcf_margin_value": 9.1,
     "fcf_score": 3,
     "rs_score": 5,
-    "rs_ratio": 42.1,
+    "rs_ratio": 41.7,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3840,18 +3840,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "VEEV": {
-    "score": 79,
-    "fund_score": 46,
-    "tech_score": 23,
+    "score": 76,
+    "fund_score": 39,
+    "tech_score": 29,
     "price": 273.02,
     "avg_volume": 1496709,
     "market_cap": 44712214528,
     "sector": "Healthcare",
     "company_name": "Veeva Systems Inc.",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Buy",
     "buy_price": 262.19433364868166,
     "target_price": 289.4415008544922,
     "stop_loss": 254.3285036392212,
@@ -3870,7 +3870,7 @@
     "fcf_margin_value": 35.0,
     "fcf_score": 10,
     "rs_score": 1,
-    "rs_ratio": 4.3,
+    "rs_ratio": 4.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3903,18 +3903,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "PLTR": {
-    "score": 85,
-    "fund_score": 57,
-    "tech_score": 18,
+    "score": 76,
+    "fund_score": 48,
+    "tech_score": 23,
     "price": 205.75,
     "avg_volume": 22693025,
     "market_cap": 495754117120,
     "sector": "Technology",
     "company_name": "Palantir Technologies Inc.",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Buy",
     "buy_price": 184.4499969482422,
     "target_price": 212.94000244140625,
     "stop_loss": 171.53849716186525,
@@ -3933,7 +3933,7 @@
     "fcf_margin_value": 36.4,
     "fcf_score": 10,
     "rs_score": 3,
-    "rs_ratio": 11.8,
+    "rs_ratio": 11.5,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -3966,11 +3966,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "AI": {
-    "score": 16,
-    "fund_score": 8,
+    "score": 15,
+    "fund_score": 7,
     "tech_score": 6,
     "price": 4.86,
     "avg_volume": 6036174,
@@ -3996,7 +3996,7 @@
     "fcf_margin_value": 22.7,
     "fcf_score": 7,
     "rs_score": 0,
-    "rs_ratio": -49.8,
+    "rs_ratio": -50.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -4029,11 +4029,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "PATH": {
-    "score": 44,
-    "fund_score": 34,
+    "score": 34,
+    "fund_score": 29,
     "tech_score": 2,
     "price": 9.05,
     "avg_volume": 30307309,
@@ -4059,7 +4059,7 @@
     "fcf_margin_value": 24.8,
     "fcf_score": 8,
     "rs_score": 0,
-    "rs_ratio": -23.2,
+    "rs_ratio": -23.5,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -4092,18 +4092,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "U": {
-    "score": 58,
-    "fund_score": 34,
-    "tech_score": 16,
+    "score": 48,
+    "fund_score": 29,
+    "tech_score": 14,
     "price": 51.5,
     "avg_volume": 11405896,
     "market_cap": 22857179136,
     "sector": "Technology",
     "company_name": "Unity Software Inc.",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 51.5,
     "target_price": 54.26499938964844,
     "stop_loss": 50.20587029457092,
@@ -4122,7 +4122,7 @@
     "fcf_margin_value": 28.9,
     "fcf_score": 9,
     "rs_score": 5,
-    "rs_ratio": 29.3,
+    "rs_ratio": 29.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -4155,18 +4155,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "AAPL": {
-    "score": 70,
-    "fund_score": 44,
-    "tech_score": 16,
+    "score": 60,
+    "fund_score": 37,
+    "tech_score": 17,
     "price": 341.54,
     "avg_volume": 44428700,
     "market_cap": 4963321774080,
     "sector": "Technology",
     "company_name": "Apple Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 344.4935012817383,
     "target_price": 351.4629664920778,
     "stop_loss": 337.15439758300784,
@@ -4185,19 +4185,19 @@
     "fcf_margin_value": 22.1,
     "fcf_score": 7,
     "rs_score": 3,
-    "rs_ratio": 6.8,
+    "rs_ratio": 6.4,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 48.98686593932249,
+    "rsi_value": 48.986865936426526,
     "ma5": 335.32200927734374,
     "ma20": 344.4935012817383,
     "ma60": 343.6652038574219,
-    "ma120": 332.41271082560223,
-    "atr_value": 7.194765638977912,
+    "ma120": 332.41271107991537,
+    "atr_value": 7.194765636008996,
     "mfi_value": 57.06767096080014,
     "analyst_comment": "ROE 142.3%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 33.0%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +12% \uc131\uc7a5\uc138. FCF Margin 22%\ub85c \uc6b0\uc218\ud55c \ud604\uae08\ud750\ub984. MA20>MA60 \uc815\ubc30\uc5f4\uc774\ub098 \ub2e8\uae30 \uc870\uc815 \uad6c\uac04. RSI 49\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 131\uba85 \uc911 75\uba85 \ub9e4\uc218 \uc758\uacac(Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $350 (\ud604\uc7ac\uac00 \ub300\ube44 +3% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \ub0b4 \uc870\uc815 \uad6c\uac04\uc73c\ub85c \ubd84\ud560 \ub9e4\uc218 \uc811\uadfc \uad8c\uc7a5.",
     "analyst_data": {
@@ -4218,12 +4218,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "DELL": {
-    "score": 48,
-    "fund_score": 28,
-    "tech_score": 10,
+    "score": 40,
+    "fund_score": 24,
+    "tech_score": 9,
     "price": 348.72,
     "avg_volume": 8170263,
     "market_cap": 217438142464,
@@ -4248,19 +4248,19 @@
     "fcf_margin_value": 2.9,
     "fcf_score": 0,
     "rs_score": 0,
-    "rs_ratio": -29.8,
+    "rs_ratio": -30.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 50.543425291082116,
+    "rsi_value": 50.54342529108605,
     "ma5": 346.2220031738281,
     "ma20": 333.4079986572266,
     "ma60": 407.21309051513674,
     "ma120": 437.92246297200523,
-    "atr_value": 26.34010646573198,
+    "atr_value": 26.34010646637787,
     "mfi_value": 55.86403325089269,
     "analyst_comment": "\ub9e4\ucd9c YoY +103% \uace0\uc131\uc7a5. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 51\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 88\uba85 \uc911 60\uba85 \ub9e4\uc218 \uc758\uacac(Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $475 (\ud604\uc7ac\uac00 \ub300\ube44 +36% \uc0c1\uc2b9\uc5ec\ub825). \ud558\ub77d \ucd94\uc138\ub85c \ubc18\ub4f1 \uc2e0\ud638 \ud655\uc778 \uc804\uae4c\uc9c0 \uad00\ub9dd \uad8c\uc7a5.",
     "analyst_data": {
@@ -4281,11 +4281,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "HPE": {
-    "score": 48,
-    "fund_score": 32,
+    "score": 39,
+    "fund_score": 27,
     "tech_score": 8,
     "price": 48.53,
     "avg_volume": 19045012,
@@ -4311,19 +4311,19 @@
     "fcf_margin_value": 8.0,
     "fcf_score": 3,
     "rs_score": 0,
-    "rs_ratio": -18.3,
+    "rs_ratio": -18.7,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 54.056002244815105,
+    "rsi_value": 54.05600224495986,
     "ma5": 47.363999938964845,
     "ma20": 44.94754009246826,
     "ma60": 52.63252824147542,
     "ma120": 52.64914719263712,
-    "atr_value": 2.85851775396663,
+    "atr_value": 2.858517753935851,
     "mfi_value": 61.183099827217745,
     "analyst_comment": "ROE 16.9%\ub85c \uc591\ud638\ud55c \uc218\uc775\uc131. \ub9e4\ucd9c YoY +50% \uace0\uc131\uc7a5. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 54\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 72\uba85 \uc911 43\uba85 \ub9e4\uc218 \uc758\uacac(Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $64 (\ud604\uc7ac\uac00 \ub300\ube44 +31% \uc0c1\uc2b9\uc5ec\ub825). \ud558\ub77d \ucd94\uc138\ub85c \ubc18\ub4f1 \uc2e0\ud638 \ud655\uc778 \uc804\uae4c\uc9c0 \uad00\ub9dd \uad8c\uc7a5.",
     "analyst_data": {
@@ -4344,18 +4344,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "SMCI": {
-    "score": 63,
-    "fund_score": 44,
-    "tech_score": 9,
+    "score": 53,
+    "fund_score": 37,
+    "tech_score": 11,
     "price": 25.98,
     "avg_volume": 39035222,
     "market_cap": 17126727680,
     "sector": "Technology",
     "company_name": "Super Micro Computer, Inc.",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 21.020000457763672,
     "target_price": 30.206500021616616,
     "stop_loss": 20.389400444030763,
@@ -4374,7 +4374,7 @@
     "fcf_margin_value": -15.2,
     "fcf_score": 0,
     "rs_score": 0,
-    "rs_ratio": -32.4,
+    "rs_ratio": -32.8,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -4407,18 +4407,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ANET": {
-    "score": 85,
-    "fund_score": 55,
-    "tech_score": 20,
+    "score": 74,
+    "fund_score": 46,
+    "tech_score": 23,
     "price": 226.3,
     "avg_volume": 7430779,
     "market_cap": 285907943424,
     "sector": "Technology",
     "company_name": "Arista Networks, Inc.",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Buy",
     "buy_price": 226.3,
     "target_price": 231.83071590786938,
     "stop_loss": 210.45900000000003,
@@ -4436,8 +4436,8 @@
     "peg_value": 1.43,
     "fcf_margin_value": 25.2,
     "fcf_score": 8,
-    "rs_score": 5,
-    "rs_ratio": 15.0,
+    "rs_score": 3,
+    "rs_ratio": 14.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -4470,21 +4470,21 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "CSCO": {
-    "score": 73,
-    "fund_score": 46,
-    "tech_score": 20,
+    "score": 69,
+    "fund_score": 39,
+    "tech_score": 26,
     "price": 130.62,
     "avg_volume": 22785707,
     "market_cap": 514962554880,
     "sector": "Technology",
     "company_name": "Cisco Systems, Inc.",
-    "verdict": "Buy",
-    "buy_price": 121.23789197334864,
-    "target_price": 136.93579439878962,
-    "stop_loss": 112.75123953521424,
+    "verdict": "Hold",
+    "buy_price": 121.23789197312578,
+    "target_price": 136.93579439878948,
+    "stop_loss": 112.75123953500699,
     "strategy": "\u26a0\ufe0f \uc870\uc815\ub300\uae30(\uc9c4\uc785\uc870\uac74\uac00)",
     "comment": "\u26a1\uacfc\uc5f4\uacbd\uacc4, ROE:30.4%, OPM:27.2%",
     "contrarian_adjustment": -3,
@@ -4500,19 +4500,19 @@
     "fcf_margin_value": 15.5,
     "fcf_score": 5,
     "rs_score": 5,
-    "rs_ratio": 27.6,
+    "rs_ratio": 27.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 74.55096868422606,
+    "rsi_value": 74.55096868182189,
     "ma5": 127.69199981689454,
     "ma20": 113.13950004577637,
     "ma60": 107.97635650634766,
     "ma120": 110.15427271525066,
-    "atr_value": 4.691054013325684,
+    "atr_value": 4.69105401343711,
     "mfi_value": 76.58783996513858,
     "analyst_comment": "ROE 30.4%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 27.2%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +24% \uc131\uc7a5\uc138. FCF Margin 16%\ub85c \uc6b0\uc218\ud55c \ud604\uae08\ud750\ub984. MA20>MA60 \uc815\ubc30\uc5f4 \uc0c1\ud0dc\ub85c \uc0c1\uc2b9 \ucd94\uc138 \uc9c4\ud589 \uc911. RSI 75\uc73c\ub85c \uacfc\ub9e4\uc218 \uc601\uc5ed \u2192 \ub2e8\uae30 \uc870\uc815 \uc720\uc758. \uc6d4\uac00 86\uba85 \uc911 57\uba85 \ub9e4\uc218 \uc758\uacac(Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $129 (\ud604\uc7ac\uac00 \ub300\ube44 -1%). \uacfc\uc5f4 \uad6c\uac04\uc73c\ub85c \uc2e0\uaddc \uc9c4\uc785\ubcf4\ub2e4 \uc870\uc815 \ud6c4 \uc7ac\uc9c4\uc785 \uad8c\uc7a5.",
     "analyst_data": {
@@ -4533,12 +4533,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "AKAM": {
-    "score": 32,
-    "fund_score": 10,
-    "tech_score": 17,
+    "score": 39,
+    "fund_score": 9,
+    "tech_score": 22,
     "price": 118.58,
     "avg_volume": 6576379,
     "market_cap": 17102695424,
@@ -4563,7 +4563,7 @@
     "fcf_margin_value": 4.3,
     "fcf_score": 0,
     "rs_score": 3,
-    "rs_ratio": 12.4,
+    "rs_ratio": 12.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -4596,18 +4596,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "NTAP": {
-    "score": 77,
-    "fund_score": 49,
-    "tech_score": 20,
+    "score": 71,
+    "fund_score": 41,
+    "tech_score": 25,
     "price": 200.26,
     "avg_volume": 2215263,
     "market_cap": 39140286464,
     "sector": "Technology",
     "company_name": "NetApp, Inc.",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Buy",
     "buy_price": 194.05857950846354,
     "target_price": 231.55999755859375,
     "stop_loss": 180.4744789428711,
@@ -4626,19 +4626,19 @@
     "fcf_margin_value": 16.3,
     "fcf_score": 6,
     "rs_score": 3,
-    "rs_ratio": 6.8,
+    "rs_ratio": 6.4,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 62.46882642754628,
+    "rsi_value": 62.46882642815911,
     "ma5": 193.01799926757812,
     "ma20": 176.54700088500977,
     "ma60": 194.05857950846354,
     "ma120": 189.08365999857585,
-    "atr_value": 9.274737921086102,
+    "atr_value": 9.2747379208884,
     "mfi_value": 62.525885093561534,
     "analyst_comment": "ROE 118.6%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 26.1%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +35% \uace0\uc131\uc7a5. FCF Margin 16%\ub85c \uc6b0\uc218\ud55c \ud604\uae08\ud750\ub984. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 62\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 \ub9e4\uc218 24 / \ubcf4\uc720 38 / \ub9e4\ub3c4 0. \ud3c9\uade0 \ubaa9\ud45c\uac00 $206 (\ud604\uc7ac\uac00 \ub300\ube44 +3% \uc0c1\uc2b9\uc5ec\ub825). \ud6a1\ubcf4 \uad6c\uac04 \ud558\ub2e8 \uc811\uadfc \uc911\uc73c\ub85c \uc9c0\uc9c0\uc120 \ud655\uc778 \ud6c4 \ub9e4\uc218 \uac80\ud1a0.",
     "analyst_data": {
@@ -4659,18 +4659,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "STX": {
-    "score": 70,
-    "fund_score": 52,
-    "tech_score": 8,
+    "score": 58,
+    "fund_score": 44,
+    "tech_score": 11,
     "price": 588.95,
     "avg_volume": 4969847,
     "market_cap": 135200014336,
     "sector": "Technology",
     "company_name": "Seagate Technology Holdings PLC",
-    "verdict": "Buy",
+    "verdict": "Avoid",
     "buy_price": 494.0,
     "target_price": 619.6090026855469,
     "stop_loss": 459.42,
@@ -4689,19 +4689,19 @@
     "fcf_margin_value": 16.6,
     "fcf_score": 6,
     "rs_score": 0,
-    "rs_ratio": -30.0,
+    "rs_ratio": -30.4,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 53.70663657719238,
+    "rsi_value": 53.70663657675724,
     "ma5": 602.5080078125,
     "ma20": 547.4145050048828,
     "ma60": 619.6090026855469,
     "ma120": 735.1315531412761,
-    "atr_value": 43.51166608557844,
+    "atr_value": 43.51166608681962,
     "mfi_value": 33.63930919591502,
     "analyst_comment": "ROE 259.4%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 40.5%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +61% \uace0\uc131\uc7a5. FCF Margin 17%\ub85c \uc6b0\uc218\ud55c \ud604\uae08\ud750\ub984. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 54\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 77\uba85 \uc911 67\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $958 (\ud604\uc7ac\uac00 \ub300\ube44 +63% \uc0c1\uc2b9\uc5ec\ub825). \ud558\ub77d \ucd94\uc138\ub85c \ubc18\ub4f1 \uc2e0\ud638 \ud655\uc778 \uc804\uae4c\uc9c0 \uad00\ub9dd \uad8c\uc7a5.",
     "analyst_data": {
@@ -4722,18 +4722,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "WDC": {
-    "score": 80,
-    "fund_score": 55,
-    "tech_score": 15,
+    "score": 70,
+    "fund_score": 46,
+    "tech_score": 19,
     "price": 351.5,
     "avg_volume": 8170825,
     "market_cap": 131574628352,
     "sector": "Technology",
     "company_name": "Western Digital Corporation",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Buy",
     "buy_price": 341.6716954549154,
     "target_price": 402.01655283131817,
     "stop_loss": 328.3175812020592,
@@ -4752,19 +4752,19 @@
     "fcf_margin_value": 18.8,
     "fcf_score": 6,
     "rs_score": 0,
-    "rs_ratio": -16.9,
+    "rs_ratio": -17.3,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 55.81746884220791,
+    "rsi_value": 55.8174688421374,
     "ma5": 362.1760009765625,
     "ma20": 320.86644592285154,
     "ma60": 341.6716954549154,
     "ma120": 412.8986806233724,
-    "atr_value": 24.74648642346737,
+    "atr_value": 24.746486423599833,
     "mfi_value": 51.26583181409636,
     "analyst_comment": "ROE 129.6%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 40.9%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +56% \uace0\uc131\uc7a5. FCF Margin 19%\ub85c \uc6b0\uc218\ud55c \ud604\uae08\ud750\ub984. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 56\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 78\uba85 \uc911 64\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $570 (\ud604\uc7ac\uac00 \ub300\ube44 +62% \uc0c1\uc2b9\uc5ec\ub825). \ud6a1\ubcf4 \uad6c\uac04 \ud558\ub2e8 \uc811\uadfc \uc911\uc73c\ub85c \uc9c0\uc9c0\uc120 \ud655\uc778 \ud6c4 \ub9e4\uc218 \uac80\ud1a0.",
     "analyst_data": {
@@ -4785,18 +4785,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ADP": {
-    "score": 69,
-    "fund_score": 42,
-    "tech_score": 19,
+    "score": 61,
+    "fund_score": 35,
+    "tech_score": 21,
     "price": 312.36,
     "avg_volume": 2199142,
     "market_cap": 123307048960,
     "sector": "Technology",
     "company_name": "Automatic Data Processing, Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 312.37872314453125,
     "target_price": 325.25492613133304,
     "stop_loss": 305.44072602013017,
@@ -4815,19 +4815,19 @@
     "fcf_margin_value": 29.0,
     "fcf_score": 9,
     "rs_score": 5,
-    "rs_ratio": 24.4,
+    "rs_ratio": 24.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 54.70550021994231,
+    "rsi_value": 54.70550025308853,
     "ma5": 308.50800170898435,
     "ma20": 312.37872314453125,
     "ma60": 296.18322499593097,
-    "ma120": 279.78522300720215,
-    "atr_value": 6.912550841941021,
+    "ma120": 279.7852232615153,
+    "atr_value": 6.91255081864069,
     "mfi_value": 44.24777080037551,
     "analyst_comment": "ROE 78.9%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 26.7%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. FCF Margin 29%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. MA20>MA60 \uc815\ubc30\uc5f4\uc774\ub098 \ub2e8\uae30 \uc870\uc815 \uad6c\uac04. RSI 55\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 \ub9e4\uc218 14 / \ubcf4\uc720 34 / \ub9e4\ub3c4 8. \ud3c9\uade0 \ubaa9\ud45c\uac00 $314 (\ud604\uc7ac\uac00 \ub300\ube44 +1% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \ub0b4 \uc870\uc815 \uad6c\uac04\uc73c\ub85c \ubd84\ud560 \ub9e4\uc218 \uc811\uadfc \uad8c\uc7a5.",
     "analyst_data": {
@@ -4848,18 +4848,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "PAYX": {
-    "score": 71,
-    "fund_score": 42,
-    "tech_score": 16,
+    "score": 61,
+    "fund_score": 35,
+    "tech_score": 17,
     "price": 109.5,
     "avg_volume": 2929450,
     "market_cap": 38979862528,
     "sector": "Technology",
     "company_name": "Paychex, Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 109.5,
     "target_price": 118.26558244719612,
     "stop_loss": 105.61320030212403,
@@ -4878,19 +4878,19 @@
     "fcf_margin_value": 28.6,
     "fcf_score": 9,
     "rs_score": 3,
-    "rs_ratio": 13.9,
+    "rs_ratio": 13.5,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 44.30108561475559,
+    "rsi_value": 44.301085612479795,
     "ma5": 108.347998046875,
     "ma20": 112.83749961853027,
     "ma60": 110.99162890116374,
     "ma120": 113.06339403788249,
-    "atr_value": 3.346349400771225,
+    "atr_value": 3.346349400701723,
     "mfi_value": 39.61483271493098,
     "analyst_comment": "ROE 47.1%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 39.9%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. FCF Margin 29%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. MA20>MA60 \uc815\ubc30\uc5f4\uc774\ub098 \ub2e8\uae30 \uc870\uc815 \uad6c\uac04. RSI 44\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 \ub9e4\uc218 7 / \ubcf4\uc720 46 / \ub9e4\ub3c4 6. \ud3c9\uade0 \ubaa9\ud45c\uac00 $118 (\ud604\uc7ac\uac00 \ub300\ube44 +8% \uc0c1\uc2b9\uc5ec\ub825). \uc5ed\ubc1c\uc0c1 \ub9e4\uc218 \uc2dc\uadf8\ub110 \uac10\uc9c0 \u2192 \uc800\uac00 \ub9e4\uc218 \uae30\ud68c\ub85c \ud310\ub2e8.",
     "analyst_data": {
@@ -4911,21 +4911,21 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "GOOGL": {
-    "score": 70,
-    "fund_score": 48,
-    "tech_score": 12,
+    "score": 60,
+    "fund_score": 40,
+    "tech_score": 15,
     "price": 289.92,
     "avg_volume": 35063296,
     "market_cap": 3564276547584,
     "sector": "Communication Services",
     "company_name": "Alphabet Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 276.7065356839064,
     "target_price": 303.3809804280599,
-    "stop_loss": 261.9253805319104,
+    "stop_loss": 261.9253805318326,
     "strategy": "\ud83d\udcc9 \ub20c\ub9bc\ub9e4\uc218(\uc2a4\uc719\uc800\uc810)",
     "comment": "ROE:44.3%, OPM:33.3%, PEG\uc800\ud3c9\uac00(0.51)",
     "contrarian_adjustment": 0,
@@ -4941,19 +4941,19 @@
     "fcf_margin_value": -0.2,
     "fcf_score": 0,
     "rs_score": 0,
-    "rs_ratio": -10.2,
+    "rs_ratio": -10.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 54.06964839415547,
+    "rsi_value": 54.0696483941639,
     "ma5": 281.6980041503906,
     "ma20": 281.12669982910154,
     "ma60": 303.3809804280599,
     "ma120": 324.8594706217448,
-    "atr_value": 9.854103434664026,
+    "atr_value": 9.854103434715844,
     "mfi_value": 40.57758731013565,
     "analyst_comment": "ROE 44.3%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 33.3%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +25% \uc131\uc7a5\uc138. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 54\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 181\uba85 \uc911 165\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $392 (\ud604\uc7ac\uac00 \ub300\ube44 +35% \uc0c1\uc2b9\uc5ec\ub825).",
     "analyst_data": {
@@ -4974,18 +4974,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "GOOG": {
-    "score": 70,
-    "fund_score": 48,
-    "tech_score": 12,
+    "score": 60,
+    "fund_score": 40,
+    "tech_score": 15,
     "price": 286.02,
     "avg_volume": 23103079,
     "market_cap": 3516329623552,
     "sector": "Communication Services",
     "company_name": "Alphabet Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 271.7876107204033,
     "target_price": 300.27431030273436,
     "stop_loss": 257.88355609251795,
@@ -5004,7 +5004,7 @@
     "fcf_margin_value": -0.2,
     "fcf_score": 0,
     "rs_score": 0,
-    "rs_ratio": -10.6,
+    "rs_ratio": -10.9,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -5037,21 +5037,21 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "META": {
-    "score": 73,
-    "fund_score": 45,
-    "tech_score": 18,
+    "score": 68,
+    "fund_score": 38,
+    "tech_score": 23,
     "price": 732.04,
     "avg_volume": 19305093,
     "market_cap": 1871270772736,
     "sector": "Communication Services",
     "company_name": "Meta Platforms, Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 711.1363686651782,
     "target_price": 770.6809235298438,
-    "stop_loss": 662.0060865517208,
+    "stop_loss": 662.0060863628612,
     "strategy": "\u26a0\ufe0f \ud83d\udce6 \ubc15\uc2a4\uad8c\ud558\ub2e8(\uc2a4\uc719\uc800\uc810)(R:R\uc8fc\uc758)",
     "comment": "ROE:32.3%, OPM:37.8%, MA120\u2191",
     "contrarian_adjustment": 0,
@@ -5067,19 +5067,19 @@
     "fcf_margin_value": 7.0,
     "fcf_score": 3,
     "rs_score": 1,
-    "rs_ratio": -0.8,
+    "rs_ratio": -1.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 68.22148918612258,
+    "rsi_value": 68.22148911635273,
     "ma5": 709.739990234375,
     "ma20": 658.3951782226562,
     "ma60": 662.5638468424479,
-    "ma120": 641.547747294108,
-    "atr_value": 24.565141056728667,
+    "ma120": 641.5477452596028,
+    "atr_value": 24.56514115115852,
     "mfi_value": 76.38198513465777,
     "analyst_comment": "ROE 32.3%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 37.8%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +26% \uc131\uc7a5\uc138. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 68\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 188\uba85 \uc911 166\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $841 (\ud604\uc7ac\uac00 \ub300\ube44 +15% \uc0c1\uc2b9\uc5ec\ub825). \ud6a1\ubcf4 \uad6c\uac04 \ud558\ub2e8 \uc811\uadfc \uc911\uc73c\ub85c \uc9c0\uc9c0\uc120 \ud655\uc778 \ud6c4 \ub9e4\uc218 \uac80\ud1a0.",
     "analyst_data": {
@@ -5100,18 +5100,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "NFLX": {
-    "score": 76,
-    "fund_score": 55,
-    "tech_score": 11,
+    "score": 62,
+    "fund_score": 46,
+    "tech_score": 13,
     "price": 63.2,
     "avg_volume": 41303950,
     "market_cap": 259519807488,
     "sector": "Communication Services",
     "company_name": "Netflix, Inc.",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Hold",
     "buy_price": 61.38999938964844,
     "target_price": 67.48999786376953,
     "stop_loss": 58.476281053084044,
@@ -5130,7 +5130,7 @@
     "fcf_margin_value": 51.2,
     "fcf_score": 10,
     "rs_score": 0,
-    "rs_ratio": -6.9,
+    "rs_ratio": -7.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -5163,12 +5163,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "TTD": {
-    "score": 62,
-    "fund_score": 32,
-    "tech_score": 25,
+    "score": 65,
+    "fund_score": 27,
+    "tech_score": 32,
     "price": 15.43,
     "avg_volume": 18617900,
     "market_cap": 7296658944,
@@ -5193,7 +5193,7 @@
     "fcf_margin_value": 27.1,
     "fcf_score": 10,
     "rs_score": 5,
-    "rs_ratio": 27.2,
+    "rs_ratio": 26.8,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -5226,11 +5226,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "TTWO": {
     "score": 22,
-    "fund_score": 6,
+    "fund_score": 5,
     "tech_score": 8,
     "price": 212.19,
     "avg_volume": 3719995,
@@ -5256,7 +5256,7 @@
     "fcf_margin_value": 12.3,
     "fcf_score": 5,
     "rs_score": 3,
-    "rs_ratio": 9.5,
+    "rs_ratio": 9.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -5289,12 +5289,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "RBLX": {
-    "score": 46,
-    "fund_score": 21,
-    "tech_score": 20,
+    "score": 51,
+    "fund_score": 18,
+    "tech_score": 26,
     "price": 75.43,
     "avg_volume": 11434453,
     "market_cap": 53986258944,
@@ -5319,7 +5319,7 @@
     "fcf_margin_value": 29.1,
     "fcf_score": 10,
     "rs_score": 5,
-    "rs_ratio": 59.5,
+    "rs_ratio": 59.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -5352,21 +5352,21 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "NTES": {
-    "score": 59,
-    "fund_score": 44,
-    "tech_score": 13,
+    "score": 50,
+    "fund_score": 37,
+    "tech_score": 15,
     "price": 108.58,
     "avg_volume": 860644,
     "market_cap": 69508530176,
     "sector": "Communication Services",
     "company_name": "NetEase, Inc.",
-    "verdict": "Hold",
-    "buy_price": 101.3642872598236,
+    "verdict": "Avoid",
+    "buy_price": 101.36428725982425,
     "target_price": 114.73662223815919,
-    "stop_loss": 97.57927235484087,
+    "stop_loss": 97.5792723548154,
     "strategy": "\ud83d\udd04 \ubc18\ub4f1\ub300\uae30(BB\ud558\ub2e8)",
     "comment": "ROE:19.4%, OPM:36.6%, FCF:32%",
     "contrarian_adjustment": 0,
@@ -5382,28 +5382,28 @@
     "fcf_margin_value": 32.0,
     "fcf_score": 10,
     "rs_score": 1,
-    "rs_ratio": -2.1,
+    "rs_ratio": -2.5,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 49.22450720920584,
+    "rsi_value": 49.22450720923335,
     "ma5": 107.19599761962891,
     "ma20": 105.88423194885254,
     "ma60": 114.73662223815919,
     "ma120": 119.08511695861816,
-    "atr_value": 2.5233432699884824,
+    "atr_value": 2.5233432700059035,
     "mfi_value": 59.92458304830953,
     "analyst_comment": "ROE 19.4%\ub85c \uc591\ud638\ud55c \uc218\uc775\uc131. \uc601\uc5c5\uc774\uc775\ub960 36.6%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. FCF Margin 32%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 49\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 98\uba85 \uc911 94\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $151 (\ud604\uc7ac\uac00 \ub300\ube44 +39% \uc0c1\uc2b9\uc5ec\ub825). \ud558\ub77d \ucd94\uc138\ub85c \ubc18\ub4f1 \uc2e0\ud638 \ud655\uc778 \uc804\uae4c\uc9c0 \uad00\ub9dd \uad8c\uc7a5.",
     "analyst_data": {
       "buy_count": 94,
       "hold_count": 4,
       "sell_count": 0,
-      "target_low": 110.635414,
-      "target_mean": 151.1095,
-      "target_high": 185.815,
+      "target_low": 110.478676,
+      "target_mean": 150.89542,
+      "target_high": 185.55176,
       "news": [
         {
           "title": "",
@@ -5415,12 +5415,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "SIRI": {
-    "score": 49,
-    "fund_score": 28,
-    "tech_score": 16,
+    "score": 42,
+    "fund_score": 24,
+    "tech_score": 15,
     "price": 32.76,
     "avg_volume": 4328207,
     "market_cap": 11023304704,
@@ -5445,19 +5445,19 @@
     "fcf_margin_value": 14.7,
     "fcf_score": 6,
     "rs_score": 5,
-    "rs_ratio": 29.0,
+    "rs_ratio": 28.7,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 59.141649500784155,
+    "rsi_value": 59.14164950011746,
     "ma5": 31.78199920654297,
     "ma20": 32.368999576568605,
     "ma60": 29.93205165863037,
-    "ma120": 29.403880802790322,
-    "atr_value": 0.8547993725902981,
+    "ma120": 29.40388085047404,
+    "atr_value": 0.8547993727342458,
     "mfi_value": 41.10159480958282,
     "analyst_comment": "ROE 7.6%\ub85c \uc218\uc775\uc131 \ubcf4\ud1b5. \uc601\uc5c5\uc774\uc775\ub960 22.3%\ub85c \uc548\uc815\uc801. MA20>MA60 \uc815\ubc30\uc5f4 \uc0c1\ud0dc\ub85c \uc0c1\uc2b9 \ucd94\uc138 \uc9c4\ud589 \uc911. RSI 59\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 \ub9e4\uc218 19 / \ubcf4\uc720 14 / \ub9e4\ub3c4 9. \ud3c9\uade0 \ubaa9\ud45c\uac00 $34 (\ud604\uc7ac\uac00 \ub300\ube44 +5% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \uc9c0\uc18d \uc911\uc73c\ub85c \ucd94\uc138 \ucd94\uc885 \ub9e4\ub9e4\uac00 \uc720\ud6a8.",
     "analyst_data": {
@@ -5478,12 +5478,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "FOX": {
-    "score": 62,
-    "fund_score": 39,
-    "tech_score": 21,
+    "score": 61,
+    "fund_score": 33,
+    "tech_score": 27,
     "price": 65.37,
     "avg_volume": 1042258,
     "market_cap": 27573159936,
@@ -5491,8 +5491,8 @@
     "company_name": "Fox Corporation",
     "verdict": "Hold",
     "buy_price": 65.37,
-    "target_price": 69.02991449627822,
-    "stop_loss": 61.710085503721785,
+    "target_price": 69.029914496278,
+    "stop_loss": 61.710085503722006,
     "strategy": "\u26a0\ufe0f \ud83d\udcc8 \ucd94\uc138\ucd94\uc885(MA20\u2191)(R:R\uc8fc\uc758)",
     "comment": "ROE:16.6%, OPM:22.3%, MA120\u2191",
     "contrarian_adjustment": 0,
@@ -5508,19 +5508,19 @@
     "fcf_margin_value": 6.7,
     "fcf_score": 3,
     "rs_score": 5,
-    "rs_ratio": 19.3,
+    "rs_ratio": 18.9,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 66.74828085581045,
+    "rsi_value": 66.74828085580944,
     "ma5": 62.63800048828125,
     "ma20": 61.61350021362305,
     "ma60": 59.135833485921225,
     "ma120": 57.376420148213704,
-    "atr_value": 1.8299572481391082,
+    "atr_value": 1.8299572481389978,
     "mfi_value": 64.89496427409973,
     "analyst_comment": "ROE 16.6%\ub85c \uc591\ud638\ud55c \uc218\uc775\uc131. \uc601\uc5c5\uc774\uc775\ub960 22.3%\ub85c \uc548\uc815\uc801. \ub9e4\ucd9c YoY +22% \uc131\uc7a5\uc138. MA20>MA60 \uc815\ubc30\uc5f4 \uc0c1\ud0dc\ub85c \uc0c1\uc2b9 \ucd94\uc138 \uc9c4\ud589 \uc911. RSI 67\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc0c1\uc2b9 \ucd94\uc138 \uc9c0\uc18d \uc911\uc73c\ub85c \ucd94\uc138 \ucd94\uc885 \ub9e4\ub9e4\uac00 \uc720\ud6a8.",
     "analyst_data": {
@@ -5538,21 +5538,21 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "FOXA": {
-    "score": 65,
-    "fund_score": 39,
-    "tech_score": 18,
+    "score": 62,
+    "fund_score": 33,
+    "tech_score": 23,
     "price": 73.11,
     "avg_volume": 6459368,
     "market_cap": 41519591424,
     "sector": "Communication Services",
     "company_name": "Fox Corporation",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 73.11,
-    "target_price": 77.31239698502881,
-    "stop_loss": 68.90760301497119,
+    "target_price": 77.31239698502851,
+    "stop_loss": 68.90760301497149,
     "strategy": "\u26a0\ufe0f \ud83d\udcc8 \ucd94\uc138\ucd94\uc885(MA20\u2191)(R:R\uc8fc\uc758)",
     "comment": "ROE:16.6%, OPM:22.3%, MA120\u2191",
     "contrarian_adjustment": 0,
@@ -5568,19 +5568,19 @@
     "fcf_margin_value": 6.7,
     "fcf_score": 3,
     "rs_score": 5,
-    "rs_ratio": 19.5,
+    "rs_ratio": 19.2,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 67.43576145980944,
+    "rsi_value": 67.43576145981493,
     "ma5": 70.16600036621094,
     "ma20": 68.83500022888184,
     "ma60": 66.17933336893718,
     "ma120": 64.22148803075154,
-    "atr_value": 2.101198492514407,
+    "atr_value": 2.1011984925142584,
     "mfi_value": 63.87293717657441,
     "analyst_comment": "ROE 16.6%\ub85c \uc591\ud638\ud55c \uc218\uc775\uc131. \uc601\uc5c5\uc774\uc775\ub960 22.3%\ub85c \uc548\uc815\uc801. \ub9e4\ucd9c YoY +22% \uc131\uc7a5\uc138. MA20>MA60 \uc815\ubc30\uc5f4 \uc0c1\ud0dc\ub85c \uc0c1\uc2b9 \ucd94\uc138 \uc9c4\ud589 \uc911. RSI 67\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 59\uba85 \uc911 37\uba85 \ub9e4\uc218 \uc758\uacac(Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $81 (\ud604\uc7ac\uac00 \ub300\ube44 +11% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \uc9c0\uc18d \uc911\uc73c\ub85c \ucd94\uc138 \ucd94\uc885 \ub9e4\ub9e4\uac00 \uc720\ud6a8.",
     "analyst_data": {
@@ -5601,18 +5601,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "AMZN": {
-    "score": 69,
-    "fund_score": 42,
-    "tech_score": 20,
+    "score": 65,
+    "fund_score": 35,
+    "tech_score": 25,
     "price": 272.83,
     "avg_volume": 43841828,
     "market_cap": 2950148390912,
     "sector": "Consumer Cyclical",
     "company_name": "Amazon.com, Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 272.83,
     "target_price": 288.5811038346303,
     "stop_loss": 257.07889616536966,
@@ -5631,7 +5631,7 @@
     "fcf_margin_value": -4.4,
     "fcf_score": 0,
     "rs_score": 3,
-    "rs_ratio": 14.4,
+    "rs_ratio": 14.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -5664,12 +5664,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "TSLA": {
-    "score": 33,
-    "fund_score": 6,
-    "tech_score": 20,
+    "score": 42,
+    "fund_score": 5,
+    "tech_score": 26,
     "price": 392.16,
     "avg_volume": 36482963,
     "market_cap": 1550113570816,
@@ -5694,7 +5694,7 @@
     "fcf_margin_value": 5.0,
     "fcf_score": 4,
     "rs_score": 3,
-    "rs_ratio": 8.8,
+    "rs_ratio": 8.4,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -5727,18 +5727,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "MELI": {
-    "score": 58,
-    "fund_score": 42,
-    "tech_score": 11,
+    "score": 47,
+    "fund_score": 35,
+    "tech_score": 12,
     "price": 1508.9,
     "avg_volume": 614584,
     "market_cap": 76496404480,
     "sector": "Consumer Cyclical",
     "company_name": "MercadoLibre, Inc.",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 1388.980814916637,
     "target_price": 1608.8523376464843,
     "stop_loss": 1320.204638671875,
@@ -5757,7 +5757,7 @@
     "fcf_margin_value": -6.7,
     "fcf_score": 0,
     "rs_score": 0,
-    "rs_ratio": -9.0,
+    "rs_ratio": -9.3,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -5790,18 +5790,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ABNB": {
-    "score": 77,
-    "fund_score": 54,
-    "tech_score": 18,
+    "score": 67,
+    "fund_score": 45,
+    "tech_score": 22,
     "price": 184.61,
     "avg_volume": 4754730,
     "market_cap": 110164582400,
     "sector": "Consumer Cyclical",
     "company_name": "Airbnb, Inc.",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Hold",
     "buy_price": 184.61,
     "target_price": 191.55999755859375,
     "stop_loss": 180.78538403320312,
@@ -5820,7 +5820,7 @@
     "fcf_margin_value": 23.3,
     "fcf_score": 10,
     "rs_score": 5,
-    "rs_ratio": 27.0,
+    "rs_ratio": 26.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -5853,12 +5853,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "BKNG": {
-    "score": 49,
-    "fund_score": 30,
-    "tech_score": 12,
+    "score": 40,
+    "fund_score": 25,
+    "tech_score": 11,
     "price": 152.83,
     "avg_volume": 7348563,
     "market_cap": 113659863040,
@@ -5883,19 +5883,19 @@
     "fcf_margin_value": 27.1,
     "fcf_score": 10,
     "rs_score": 1,
-    "rs_ratio": 2.4,
+    "rs_ratio": 2.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 51.40718680813446,
+    "rsi_value": 51.40718680817459,
     "ma5": 150.32000122070312,
     "ma20": 150.2010643005371,
     "ma60": 154.94444936116537,
     "ma120": 171.48649317423502,
-    "atr_value": 5.26410331291423,
+    "atr_value": 5.264103312877373,
     "mfi_value": 54.846056270456124,
     "analyst_comment": "\uc601\uc5c5\uc774\uc775\ub960 32.8%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. FCF Margin 27%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 51\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 112\uba85 \uc911 91\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $213 (\ud604\uc7ac\uac00 \ub300\ube44 +40% \uc0c1\uc2b9\uc5ec\ub825).",
     "analyst_data": {
@@ -5916,12 +5916,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "DASH": {
-    "score": 54,
-    "fund_score": 36,
-    "tech_score": 13,
+    "score": 47,
+    "fund_score": 30,
+    "tech_score": 15,
     "price": 174.89,
     "avg_volume": 4851187,
     "market_cap": 76247982080,
@@ -5946,7 +5946,7 @@
     "fcf_margin_value": 37.3,
     "fcf_score": 10,
     "rs_score": 1,
-    "rs_ratio": -1.7,
+    "rs_ratio": -2.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -5979,18 +5979,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "PDD": {
-    "score": 71,
-    "fund_score": 42,
-    "tech_score": 24,
+    "score": 69,
+    "fund_score": 35,
+    "tech_score": 30,
     "price": 89.33,
     "avg_volume": 6914553,
     "market_cap": 127152013312,
     "sector": "Consumer Cyclical",
     "company_name": "PDD Holdings Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 89.33,
     "target_price": 93.02999877929688,
     "stop_loss": 86.67153012084961,
@@ -6009,7 +6009,7 @@
     "fcf_margin_value": 12.2,
     "fcf_score": 7,
     "rs_score": 5,
-    "rs_ratio": 19.2,
+    "rs_ratio": 18.9,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -6028,9 +6028,9 @@
       "buy_count": 65,
       "hold_count": 37,
       "sell_count": 4,
-      "target_low": 84.72083,
-      "target_mean": 113.78656,
-      "target_high": 151.51648,
+      "target_low": 84.60081,
+      "target_mean": 113.62537,
+      "target_high": 151.30182,
       "news": [
         {
           "title": "",
@@ -6042,12 +6042,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "JD": {
-    "score": 24,
+    "score": 33,
     "fund_score": 3,
-    "tech_score": 19,
+    "tech_score": 24,
     "price": 26.85,
     "avg_volume": 8585757,
     "market_cap": 36260925440,
@@ -6072,7 +6072,7 @@
     "fcf_margin_value": 0.5,
     "fcf_score": 0,
     "rs_score": 3,
-    "rs_ratio": 5.4,
+    "rs_ratio": 5.0,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -6091,9 +6091,9 @@
       "buy_count": 94,
       "hold_count": 9,
       "sell_count": 3,
-      "target_low": 22.909283,
-      "target_mean": 36.618847,
-      "target_high": 48.777573,
+      "target_low": 22.876827,
+      "target_mean": 36.56697,
+      "target_high": 48.708473,
       "news": [
         {
           "title": "",
@@ -6105,18 +6105,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "LULU": {
-    "score": 55,
-    "fund_score": 42,
-    "tech_score": 8,
+    "score": 44,
+    "fund_score": 35,
+    "tech_score": 9,
     "price": 91.71,
     "avg_volume": 3834706,
     "market_cap": 9897120768,
     "sector": "Consumer Cyclical",
     "company_name": "lululemon athletica inc.",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 90.37999725341797,
     "target_price": 100.60600001017252,
     "stop_loss": 85.86099739074707,
@@ -6134,8 +6134,8 @@
     "peg_value": 0.71,
     "fcf_margin_value": 9.8,
     "fcf_score": 6,
-    "rs_score": 1,
-    "rs_ratio": -4.8,
+    "rs_score": 0,
+    "rs_ratio": -5.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -6168,12 +6168,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "CPRT": {
-    "score": 63,
-    "fund_score": 38,
-    "tech_score": 20,
+    "score": 61,
+    "fund_score": 32,
+    "tech_score": 25,
     "price": 33.58,
     "avg_volume": 12120803,
     "market_cap": 29290575872,
@@ -6198,7 +6198,7 @@
     "fcf_margin_value": 16.4,
     "fcf_score": 9,
     "rs_score": 5,
-    "rs_ratio": 24.8,
+    "rs_ratio": 24.4,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -6231,21 +6231,21 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "LLY": {
-    "score": 85,
-    "fund_score": 51,
-    "tech_score": 14,
+    "score": 75,
+    "fund_score": 43,
+    "tech_score": 17,
     "price": 1321.72,
     "avg_volume": 2845922,
     "market_cap": 1177315442688,
     "sector": "Healthcare",
     "company_name": "Eli Lilly and Company",
-    "verdict": "Strong Buy \u2605",
-    "buy_price": 1301.1183961930137,
+    "verdict": "Buy",
+    "buy_price": 1301.1183961930021,
     "target_price": 1451.260009765625,
-    "stop_loss": 1231.7781215243328,
+    "stop_loss": 1231.7781215137275,
     "strategy": "\ud83c\udfaf \uc5ed\ubc1c\uc0c1\ub9e4\uc218(\uae30\uc220\uc801\uc9c0\uc9c0)",
     "comment": "\ud83d\udcc9\uc6b0\ub7c9\uc8fc\uc870\uc815\ub9e4\uc218, ROE:86.0%, OPM:51.3%",
     "contrarian_adjustment": 8,
@@ -6261,19 +6261,19 @@
     "fcf_margin_value": 10.8,
     "fcf_score": 5,
     "rs_score": 5,
-    "rs_ratio": 17.0,
+    "rs_ratio": 16.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 40.14736854863894,
+    "rsi_value": 40.14736859113313,
     "ma5": 1321.4599853515624,
     "ma20": 1375.6159790039062,
     "ma60": 1323.6325561523438,
-    "ma120": 1250.4634755452473,
-    "atr_value": 34.67013733434049,
+    "ma120": 1250.4634745279948,
+    "atr_value": 34.67013733963732,
     "mfi_value": 33.35800760282484,
     "analyst_comment": "ROE 86.0%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 51.3%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +39% \uace0\uc131\uc7a5. MA20>MA60 \uc815\ubc30\uc5f4\uc774\ub098 \ub2e8\uae30 \uc870\uc815 \uad6c\uac04. RSI 40\uc73c\ub85c \ub9e4\ub3c4\uc138 \uc6b0\uc704. \uc6d4\uac00 92\uba85 \uc911 76\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $1531 (\ud604\uc7ac\uac00 \ub300\ube44 +16% \uc0c1\uc2b9\uc5ec\ub825). \uc5ed\ubc1c\uc0c1 \ub9e4\uc218 \uc2dc\uadf8\ub110 \uac10\uc9c0 \u2192 \uc800\uac00 \ub9e4\uc218 \uae30\ud68c\ub85c \ud310\ub2e8.",
     "analyst_data": {
@@ -6294,12 +6294,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "MRNA": {
-    "score": 42,
-    "fund_score": 12,
-    "tech_score": 18,
+    "score": 39,
+    "fund_score": 10,
+    "tech_score": 16,
     "price": 249.31,
     "avg_volume": 13908979,
     "market_cap": 100876050432,
@@ -6324,7 +6324,7 @@
     "fcf_margin_value": -23.1,
     "fcf_score": 0,
     "rs_score": 5,
-    "rs_ratio": 33.0,
+    "rs_ratio": 32.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -6357,18 +6357,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "REGN": {
-    "score": 72,
-    "fund_score": 42,
-    "tech_score": 20,
+    "score": 69,
+    "fund_score": 35,
+    "tech_score": 26,
     "price": 1032.19,
     "avg_volume": 867650,
     "market_cap": 106777837568,
     "sector": "Healthcare",
     "company_name": "Regeneron Pharmaceuticals, Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 1032.19,
     "target_price": 1068.0,
     "stop_loss": 1006.5770496826173,
@@ -6387,19 +6387,19 @@
     "fcf_margin_value": 15.3,
     "fcf_score": 6,
     "rs_score": 5,
-    "rs_ratio": 34.8,
+    "rs_ratio": 34.4,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 62.609136046053464,
+    "rsi_value": 62.60913605101812,
     "ma5": 1027.63798828125,
     "ma20": 1016.7444946289063,
     "ma60": 901.2595621744791,
-    "ma120": 829.823764038086,
-    "atr_value": 26.04763894807154,
+    "ma120": 829.8237645467123,
+    "atr_value": 26.047638948501113,
     "mfi_value": 57.411474386062885,
     "analyst_comment": "ROE 14.9%\ub85c \uc591\ud638\ud55c \uc218\uc775\uc131. \uc601\uc5c5\uc774\uc775\ub960 30.4%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +36% \uace0\uc131\uc7a5. FCF Margin 15%\ub85c \uc6b0\uc218\ud55c \ud604\uae08\ud750\ub984. MA20>MA60 \uc815\ubc30\uc5f4 \uc0c1\ud0dc\ub85c \uc0c1\uc2b9 \ucd94\uc138 \uc9c4\ud589 \uc911. RSI 63\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 84\uba85 \uc911 56\uba85 \ub9e4\uc218 \uc758\uacac(Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $1039 (\ud604\uc7ac\uac00 \ub300\ube44 +1% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \uc9c0\uc18d \uc911\uc73c\ub85c \ucd94\uc138 \ucd94\uc885 \ub9e4\ub9e4\uac00 \uc720\ud6a8.",
     "analyst_data": {
@@ -6420,18 +6420,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "VRTX": {
-    "score": 58,
-    "fund_score": 44,
-    "tech_score": 4,
+    "score": 46,
+    "fund_score": 37,
+    "tech_score": 5,
     "price": 517.44,
     "avg_volume": 1398861,
     "market_cap": 131190538240,
     "sector": "Healthcare",
     "company_name": "Vertex Pharmaceuticals Incorpor",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 532.7144989013672,
     "target_price": 568.6699829101562,
     "stop_loss": 501.0513501462748,
@@ -6450,7 +6450,7 @@
     "fcf_margin_value": 18.1,
     "fcf_score": 7,
     "rs_score": 1,
-    "rs_ratio": 4.1,
+    "rs_ratio": 3.7,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -6483,12 +6483,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "BIIB": {
-    "score": 54,
-    "fund_score": 24,
-    "tech_score": 20,
+    "score": 57,
+    "fund_score": 20,
+    "tech_score": 26,
     "price": 298.19,
     "avg_volume": 1368146,
     "market_cap": 44078514176,
@@ -6513,7 +6513,7 @@
     "fcf_margin_value": 7.8,
     "fcf_score": 4,
     "rs_score": 5,
-    "rs_ratio": 36.7,
+    "rs_ratio": 36.4,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -6546,18 +6546,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ISRG": {
-    "score": 81,
-    "fund_score": 49,
-    "tech_score": 20,
+    "score": 75,
+    "fund_score": 41,
+    "tech_score": 25,
     "price": 431.72,
     "avg_volume": 2343569,
     "market_cap": 149653028864,
     "sector": "Healthcare",
     "company_name": "Intuitive Surgical, Inc.",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Buy",
     "buy_price": 431.19000244140625,
     "target_price": 485.8500061035156,
     "stop_loss": 404.4748824516557,
@@ -6576,7 +6576,7 @@
     "fcf_margin_value": 29.7,
     "fcf_score": 10,
     "rs_score": 3,
-    "rs_ratio": 13.1,
+    "rs_ratio": 12.7,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -6609,18 +6609,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "DXCM": {
-    "score": 67,
-    "fund_score": 46,
-    "tech_score": 11,
+    "score": 56,
+    "fund_score": 39,
+    "tech_score": 12,
     "price": 80.34,
     "avg_volume": 5096793,
     "market_cap": 29962874880,
     "sector": "Healthcare",
     "company_name": "DexCom, Inc.",
-    "verdict": "Buy",
+    "verdict": "Avoid",
     "buy_price": 78.93000030517578,
     "target_price": 86.19000244140625,
     "stop_loss": 76.5621002960205,
@@ -6639,7 +6639,7 @@
     "fcf_margin_value": 15.9,
     "fcf_score": 7,
     "rs_score": 1,
-    "rs_ratio": -3.1,
+    "rs_ratio": -3.5,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -6672,11 +6672,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ALGN": {
-    "score": 39,
-    "fund_score": 25,
+    "score": 32,
+    "fund_score": 21,
     "tech_score": 7,
     "price": 145.41,
     "avg_volume": 995847,
@@ -6702,7 +6702,7 @@
     "fcf_margin_value": 13.8,
     "fcf_score": 6,
     "rs_score": 1,
-    "rs_ratio": 4.9,
+    "rs_ratio": 4.5,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -6735,18 +6735,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "IDXX": {
-    "score": 75,
-    "fund_score": 49,
-    "tech_score": 16,
+    "score": 66,
+    "fund_score": 41,
+    "tech_score": 19,
     "price": 724.95,
     "avg_volume": 576784,
     "market_cap": 57116102656,
     "sector": "Healthcare",
     "company_name": "IDEXX Laboratories, Inc.",
-    "verdict": "Strong Buy \u2605",
+    "verdict": "Hold",
     "buy_price": 724.95,
     "target_price": 759.4834284041319,
     "stop_loss": 704.69141116333,
@@ -6765,7 +6765,7 @@
     "fcf_margin_value": 22.8,
     "fcf_score": 9,
     "rs_score": 5,
-    "rs_ratio": 46.2,
+    "rs_ratio": 45.8,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -6798,18 +6798,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "PODD": {
-    "score": 63,
-    "fund_score": 44,
-    "tech_score": 12,
+    "score": 53,
+    "fund_score": 37,
+    "tech_score": 14,
     "price": 138.73,
     "avg_volume": 1513339,
     "market_cap": 9623843840,
     "sector": "Healthcare",
     "company_name": "Insulet Corporation",
-    "verdict": "Hold",
+    "verdict": "Avoid",
     "buy_price": 131.4462539259979,
     "target_price": 141.3486651102702,
     "stop_loss": 127.50286630821796,
@@ -6828,7 +6828,7 @@
     "fcf_margin_value": 3.6,
     "fcf_score": 0,
     "rs_score": 3,
-    "rs_ratio": 7.2,
+    "rs_ratio": 6.8,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -6861,18 +6861,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "ILMN": {
-    "score": 66,
-    "fund_score": 40,
-    "tech_score": 16,
+    "score": 61,
+    "fund_score": 34,
+    "tech_score": 20,
     "price": 232.47,
     "avg_volume": 2140480,
     "market_cap": 35149463552,
     "sector": "Healthcare",
     "company_name": "Illumina, Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 222.76900049845378,
     "target_price": 236.7346684773763,
     "stop_loss": 207.175170463562,
@@ -6891,7 +6891,7 @@
     "fcf_margin_value": 18.9,
     "fcf_score": 8,
     "rs_score": 0,
-    "rs_ratio": -10.1,
+    "rs_ratio": -10.5,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -6924,20 +6924,20 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "TMO": {
-    "score": 66,
-    "fund_score": 33,
-    "tech_score": 21,
+    "score": 67,
+    "fund_score": 28,
+    "tech_score": 27,
     "price": 718.05,
     "avg_volume": 2101257,
     "market_cap": 266048913408,
     "sector": "Healthcare",
     "company_name": "Thermo Fisher Scientific Inc",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 718.05,
-    "target_price": 757.721082390314,
+    "target_price": 757.7210824380593,
     "stop_loss": 687.4506252136231,
     "strategy": "\u26a0\ufe0f \ud83d\udcc8 \ucd94\uc138\ucd94\uc885(MA20\u2191)(R:R\uc8fc\uc758)",
     "comment": "ROE:13.4%, OPM:19.1%, FCF:14%",
@@ -6954,19 +6954,19 @@
     "fcf_margin_value": 13.6,
     "fcf_score": 6,
     "rs_score": 3,
-    "rs_ratio": 10.9,
+    "rs_ratio": 10.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 58.534284625825144,
+    "rsi_value": 58.534284524403354,
     "ma5": 712.502001953125,
     "ma20": 694.3945709228516,
     "ma60": 687.5623311360677,
     "ma120": 640.2934936523437,
-    "atr_value": 19.835541195156996,
+    "atr_value": 19.835541219029675,
     "mfi_value": 66.33030800566306,
     "analyst_comment": "ROE 13.4%\ub85c \uc591\ud638\ud55c \uc218\uc775\uc131. \uc601\uc5c5\uc774\uc775\ub960 19.1%\ub85c \uc548\uc815\uc801. MA20>MA60 \uc815\ubc30\uc5f4 \uc0c1\ud0dc\ub85c \uc0c1\uc2b9 \ucd94\uc138 \uc9c4\ud589 \uc911. RSI 59\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 83\uba85 \uc911 69\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $766 (\ud604\uc7ac\uac00 \ub300\ube44 +7% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \uc9c0\uc18d \uc911\uc73c\ub85c \ucd94\uc138 \ucd94\uc885 \ub9e4\ub9e4\uac00 \uc720\ud6a8.",
     "analyst_data": {
@@ -6987,12 +6987,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "DHR": {
     "score": 62,
-    "fund_score": 32,
-    "tech_score": 20,
+    "fund_score": 27,
+    "tech_score": 25,
     "price": 237.43,
     "avg_volume": 3875560,
     "market_cap": 167039320064,
@@ -7000,7 +7000,7 @@
     "company_name": "Danaher Corporation",
     "verdict": "Hold",
     "buy_price": 237.43,
-    "target_price": 248.84804984773342,
+    "target_price": 248.84804984773743,
     "stop_loss": 227.34706324768067,
     "strategy": "\u26a0\ufe0f \ud83d\udcc8 \ucd94\uc138\ucd94\uc885(MA20\u2191)(R:R\uc8fc\uc758)",
     "comment": "OPM:22.0%, FCF:19%, MA120\u2191",
@@ -7017,19 +7017,19 @@
     "fcf_margin_value": 18.5,
     "fcf_score": 8,
     "rs_score": 3,
-    "rs_ratio": 11.3,
+    "rs_ratio": 10.9,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 59.142144382893534,
+    "rsi_value": 59.14214438288303,
     "ma5": 234.9,
     "ma20": 229.64349822998048,
     "ma60": 227.96649932861328,
     "ma120": 216.30508155822753,
-    "atr_value": 5.709024923866714,
+    "atr_value": 5.709024923868713,
     "mfi_value": 67.51632647083153,
     "analyst_comment": "ROE 8.2%\ub85c \uc218\uc775\uc131 \ubcf4\ud1b5. \uc601\uc5c5\uc774\uc775\ub960 22.0%\ub85c \uc548\uc815\uc801. FCF Margin 18%\ub85c \uc6b0\uc218\ud55c \ud604\uae08\ud750\ub984. MA20>MA60 \uc815\ubc30\uc5f4 \uc0c1\ud0dc\ub85c \uc0c1\uc2b9 \ucd94\uc138 \uc9c4\ud589 \uc911. RSI 59\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 73\uba85 \uc911 62\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $264 (\ud604\uc7ac\uac00 \ub300\ube44 +11% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \uc9c0\uc18d \uc911\uc73c\ub85c \ucd94\uc138 \ucd94\uc885 \ub9e4\ub9e4\uac00 \uc720\ud6a8.",
     "analyst_data": {
@@ -7050,18 +7050,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "A": {
-    "score": 68,
-    "fund_score": 40,
-    "tech_score": 18,
+    "score": 65,
+    "fund_score": 34,
+    "tech_score": 23,
     "price": 184.28,
     "avg_volume": 2076542,
     "market_cap": 51939209216,
     "sector": "Healthcare",
     "company_name": "Agilent Technologies, Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 184.28,
     "target_price": 188.99000549316406,
     "stop_loss": 179.79291039276123,
@@ -7080,19 +7080,19 @@
     "fcf_margin_value": 13.5,
     "fcf_score": 6,
     "rs_score": 3,
-    "rs_ratio": 11.8,
+    "rs_ratio": 11.4,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 56.23771358545971,
+    "rsi_value": 56.237713585752346,
     "ma5": 184.86400146484374,
     "ma20": 181.6090003967285,
     "ma60": 176.3751668294271,
     "ma120": 161.50577341715496,
-    "atr_value": 4.603702282315008,
+    "atr_value": 4.603702282202262,
     "mfi_value": 56.285008665064225,
     "analyst_comment": "ROE 20.0%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 22.6%\ub85c \uc548\uc815\uc801. MA20>MA60 \uc815\ubc30\uc5f4 \uc0c1\ud0dc\ub85c \uc0c1\uc2b9 \ucd94\uc138 \uc9c4\ud589 \uc911. RSI 56\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 66\uba85 \uc911 45\uba85 \ub9e4\uc218 \uc758\uacac(Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $202 (\ud604\uc7ac\uac00 \ub300\ube44 +9% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \uc9c0\uc18d \uc911\uc73c\ub85c \ucd94\uc138 \ucd94\uc885 \ub9e4\ub9e4\uac00 \uc720\ud6a8.",
     "analyst_data": {
@@ -7113,11 +7113,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "SMR": {
-    "score": 18,
-    "fund_score": 15,
+    "score": 14,
+    "fund_score": 13,
     "tech_score": 4,
     "price": 2.73,
     "avg_volume": 32050452,
@@ -7143,7 +7143,7 @@
     "fcf_margin_value": -8492.9,
     "fcf_score": 0,
     "rs_score": 0,
-    "rs_ratio": -62.8,
+    "rs_ratio": -63.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -7176,11 +7176,11 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "OKLO": {
-    "score": 15,
-    "fund_score": 6,
+    "score": 14,
+    "fund_score": 5,
     "tech_score": 7,
     "price": 20.39,
     "avg_volume": 9605158,
@@ -7206,7 +7206,7 @@
     "fcf_margin_value": -17981.4,
     "fcf_score": 0,
     "rs_score": 0,
-    "rs_ratio": -41.7,
+    "rs_ratio": -42.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -7239,18 +7239,18 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "GEV": {
-    "score": 73,
-    "fund_score": 56,
-    "tech_score": 10,
+    "score": 59,
+    "fund_score": 47,
+    "tech_score": 12,
     "price": 799.2,
     "avg_volume": 3436225,
     "market_cap": 211529924608,
     "sector": "Industrials",
     "company_name": "GE Vernova Inc.",
-    "verdict": "Buy",
+    "verdict": "Avoid",
     "buy_price": 795.9492829194098,
     "target_price": 869.9299926757812,
     "stop_loss": 740.2328331150512,
@@ -7269,19 +7269,19 @@
     "fcf_margin_value": 50.2,
     "fcf_score": 10,
     "rs_score": 0,
-    "rs_ratio": -11.3,
+    "rs_ratio": -11.6,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 53.120954463782475,
+    "rsi_value": 53.1209544639985,
     "ma5": 802.2599975585938,
     "ma20": 760.2984985351562,
     "ma60": 839.6315989176433,
     "ma120": 913.3774546305339,
-    "atr_value": 42.1665884346178,
+    "atr_value": 42.166588433933626,
     "mfi_value": 61.669580397445216,
     "analyst_comment": "ROE 93.0%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \ub9e4\ucd9c YoY +27% \uc131\uc7a5\uc138. FCF Margin 50%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. \uc774\ub3d9\ud3c9\uade0 \uc218\ub834 \uad6c\uac04\uc73c\ub85c \ubc29\ud5a5\uc131 \ud0d0\uc0c9 \uc911. RSI 53\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 112\uba85 \uc911 94\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $1097 (\ud604\uc7ac\uac00 \ub300\ube44 +37% \uc0c1\uc2b9\uc5ec\ub825). \uacfc\uc5f4 \uad6c\uac04\uc73c\ub85c \uc2e0\uaddc \uc9c4\uc785\ubcf4\ub2e4 \uc870\uc815 \ud6c4 \uc7ac\uc9c4\uc785 \uad8c\uc7a5.",
     "analyst_data": {
@@ -7302,12 +7302,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "SYM": {
-    "score": 42,
-    "fund_score": 37,
-    "tech_score": 6,
+    "score": 32,
+    "fund_score": 31,
+    "tech_score": 7,
     "price": 34.03,
     "avg_volume": 2170828,
     "market_cap": 20631791616,
@@ -7332,7 +7332,7 @@
     "fcf_margin_value": 14.9,
     "fcf_score": 8,
     "rs_score": 0,
-    "rs_ratio": -17.7,
+    "rs_ratio": -18.1,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
@@ -7365,12 +7365,12 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "VRSK": {
-    "score": 50,
-    "fund_score": 30,
-    "tech_score": 15,
+    "score": 42,
+    "fund_score": 25,
+    "tech_score": 14,
     "price": 210.645,
     "avg_volume": 1475496,
     "market_cap": 27022893056,
@@ -7378,7 +7378,7 @@
     "company_name": "Verisk Analytics, Inc.",
     "verdict": "Avoid",
     "buy_price": 210.645,
-    "target_price": 223.08228915771954,
+    "target_price": 223.08228915054198,
     "stop_loss": 203.66192731475832,
     "strategy": "\ud83d\udcc8 \ucd94\uc138\ucd94\uc885(MA20\u2191)",
     "comment": "OPM:45.0%, FCF:29%, [AIRR]\uc778\ud504\ub77c/\ub9ac\uc1fc\uc5b4\ub9c1 \uc218\ud61c",
@@ -7395,19 +7395,19 @@
     "fcf_margin_value": 29.5,
     "fcf_score": 10,
     "rs_score": 5,
-    "rs_ratio": 30.2,
+    "rs_ratio": 29.8,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 58.5153423461808,
+    "rsi_value": 58.51534235815687,
     "ma5": 207.19700317382814,
     "ma20": 205.71911849975587,
     "ma60": 195.30138397216797,
-    "ma120": 190.9109785715739,
-    "atr_value": 6.218644578859768,
+    "ma120": 190.9109790802002,
+    "atr_value": 6.218644575270988,
     "mfi_value": 74.12149446988148,
     "analyst_comment": "\uc601\uc5c5\uc774\uc775\ub960 45.0%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. FCF Margin 30%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. MA20>MA60 \uc815\ubc30\uc5f4 \uc0c1\ud0dc\ub85c \uc0c1\uc2b9 \ucd94\uc138 \uc9c4\ud589 \uc911. RSI 59\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 58\uba85 \uc911 33\uba85 \ub9e4\uc218 \uc758\uacac(Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $236 (\ud604\uc7ac\uac00 \ub300\ube44 +12% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \uc9c0\uc18d \uc911\uc73c\ub85c \ucd94\uc138 \ucd94\uc885 \ub9e4\ub9e4\uac00 \uc720\ud6a8.",
     "analyst_data": {
@@ -7428,81 +7428,18 @@
         }
       ]
     },
-    "market_regime": "bear"
-  },
-  "ABBV": {
-    "score": 58,
-    "fund_score": 32,
-    "tech_score": 14,
-    "price": 288.17,
-    "avg_volume": 5522841,
-    "market_cap": 509374005248,
-    "sector": "Healthcare",
-    "company_name": "AbbVie Inc.",
-    "verdict": "Hold",
-    "buy_price": 288.83600158691405,
-    "target_price": 295.20001220703125,
-    "stop_loss": 280.53629516601563,
-    "strategy": "\u26a0\ufe0f \ud83d\udcca \ud480\ubc31\ub9e4\uc218(MA20)(R:R\uc8fc\uc758)",
-    "comment": "OPM:36.6%, FCF:27%, MA120\u2191",
-    "contrarian_adjustment": 0,
-    "liquidity_bonus": 5,
-    "liquidity_tier": "Hot",
-    "rotation_bonus": 7,
-    "rotation_phase": "\uc21c\ud658\ub9e4 \uae30\ub300",
-    "sector_name": "\ud5ec\uc2a4\ucf00\uc5b4",
-    "roe_value": 0,
-    "opm_value": 36.635,
-    "revenue_growth_value": 10.299999999999999,
-    "peg_value": 7.0,
-    "fcf_margin_value": 26.8,
-    "fcf_score": 10,
-    "rs_score": 3,
-    "rs_ratio": 14.4,
-    "dividend_yield_value": null,
-    "dividend_growth_score": 0,
-    "per_value": null,
-    "ev_ebitda_value": null,
-    "valuation_method": "PER",
-    "debt_equity_value": null,
-    "rsi_value": 50.8267171422556,
-    "ma5": 286.0100036621094,
-    "ma20": 288.83600158691405,
-    "ma60": 284.82819315592445,
-    "ma120": 269.6140727996826,
-    "atr_value": 6.481194060943812,
-    "mfi_value": 62.134566388111885,
-    "analyst_comment": "\uc601\uc5c5\uc774\uc775\ub960 36.6%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +10% \uc131\uc7a5\uc138. FCF Margin 27%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. MA20>MA60 \uc815\ubc30\uc5f4\uc774\ub098 \ub2e8\uae30 \uc870\uc815 \uad6c\uac04. RSI 51\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 90\uba85 \uc911 72\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $319 (\ud604\uc7ac\uac00 \ub300\ube44 +11% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \ub0b4 \uc870\uc815 \uad6c\uac04\uc73c\ub85c \ubd84\ud560 \ub9e4\uc218 \uc811\uadfc \uad8c\uc7a5.",
-    "analyst_data": {
-      "buy_count": 72,
-      "hold_count": 15,
-      "sell_count": 3,
-      "target_low": 237.0,
-      "target_mean": 318.64285,
-      "target_high": 350.0,
-      "news": [
-        {
-          "title": "",
-          "publisher": ""
-        },
-        {
-          "title": "",
-          "publisher": ""
-        }
-      ]
-    },
-    "market_regime": "bear"
+    "market_regime": "neutral"
   },
   "PEP": {
-    "score": 72,
-    "fund_score": 44,
-    "tech_score": 16,
+    "score": 63,
+    "fund_score": 37,
+    "tech_score": 18,
     "price": 139.21,
     "avg_volume": 9874834,
     "market_cap": 189707206656,
     "sector": "Consumer Defensive",
     "company_name": "Pepsico, Inc.",
-    "verdict": "Buy",
+    "verdict": "Hold",
     "buy_price": 139.21,
     "target_price": 143.87730541111134,
     "stop_loss": 136.4258,
@@ -7521,19 +7458,19 @@
     "fcf_margin_value": 9.2,
     "fcf_score": 6,
     "rs_score": 3,
-    "rs_ratio": 14.8,
+    "rs_ratio": 14.4,
     "dividend_yield_value": null,
     "dividend_growth_score": 0,
     "per_value": null,
     "ev_ebitda_value": null,
     "valuation_method": "PER",
     "debt_equity_value": null,
-    "rsi_value": 53.292915671989455,
+    "rsi_value": 53.292915722820155,
     "ma5": 137.59600219726562,
     "ma20": 138.33342819213868,
     "ma60": 135.16280466715494,
-    "ma120": 135.2761422475179,
-    "atr_value": 3.038818407614753,
+    "ma120": 135.27614161173503,
+    "atr_value": 3.0388184049099145,
     "mfi_value": 57.56924579076289,
     "analyst_comment": "ROE 52.2%\ub85c \uc218\uc775\uc131 \ucd5c\uc0c1\uc704\uad8c. \uc601\uc5c5\uc774\uc775\ub960 16.0%\ub85c \uc548\uc815\uc801. MA20>MA60 \uc815\ubc30\uc5f4 \uc0c1\ud0dc\ub85c \uc0c1\uc2b9 \ucd94\uc138 \uc9c4\ud589 \uc911. RSI 53\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 \ub9e4\uc218 17 / \ubcf4\uc720 52 / \ub9e4\ub3c4 4. \ud3c9\uade0 \ubaa9\ud45c\uac00 $142 (\ud604\uc7ac\uac00 \ub300\ube44 +2% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \uc9c0\uc18d \uc911\uc73c\ub85c \ucd94\uc138 \ucd94\uc885 \ub9e4\ub9e4\uac00 \uc720\ud6a8.",
     "analyst_data": {
@@ -7554,6 +7491,69 @@
         }
       ]
     },
-    "market_regime": "bear"
+    "market_regime": "neutral"
+  },
+  "ABBV": {
+    "score": 49,
+    "fund_score": 27,
+    "tech_score": 13,
+    "price": 288.17,
+    "avg_volume": 5522841,
+    "market_cap": 509374005248,
+    "sector": "Healthcare",
+    "company_name": "AbbVie Inc.",
+    "verdict": "Avoid",
+    "buy_price": 288.83600158691405,
+    "target_price": 295.20001220703125,
+    "stop_loss": 280.53629516601563,
+    "strategy": "\u26a0\ufe0f \ud83d\udcca \ud480\ubc31\ub9e4\uc218(MA20)(R:R\uc8fc\uc758)",
+    "comment": "OPM:36.6%, FCF:27%, MA120\u2191",
+    "contrarian_adjustment": 0,
+    "liquidity_bonus": 5,
+    "liquidity_tier": "Hot",
+    "rotation_bonus": 7,
+    "rotation_phase": "\uc21c\ud658\ub9e4 \uae30\ub300",
+    "sector_name": "\ud5ec\uc2a4\ucf00\uc5b4",
+    "roe_value": 0,
+    "opm_value": 36.635,
+    "revenue_growth_value": 10.299999999999999,
+    "peg_value": 7.0,
+    "fcf_margin_value": 26.8,
+    "fcf_score": 10,
+    "rs_score": 3,
+    "rs_ratio": 14.0,
+    "dividend_yield_value": null,
+    "dividend_growth_score": 0,
+    "per_value": null,
+    "ev_ebitda_value": null,
+    "valuation_method": "PER",
+    "debt_equity_value": null,
+    "rsi_value": 50.82671714225558,
+    "ma5": 286.0100036621094,
+    "ma20": 288.83600158691405,
+    "ma60": 284.82819315592445,
+    "ma120": 269.6140727996826,
+    "atr_value": 6.481194060943759,
+    "mfi_value": 62.134566388111885,
+    "analyst_comment": "\uc601\uc5c5\uc774\uc775\ub960 36.6%\uc758 \uace0\ub9c8\uc9c4 \uad6c\uc870. \ub9e4\ucd9c YoY +10% \uc131\uc7a5\uc138. FCF Margin 27%\ub85c \ud604\uae08\ucc3d\ucd9c\ub825 \ucd5c\uc0c1\uc704. MA20>MA60 \uc815\ubc30\uc5f4\uc774\ub098 \ub2e8\uae30 \uc870\uc815 \uad6c\uac04. RSI 51\uc73c\ub85c \ub9e4\uc218\uc138 \uc6b0\uc704. \uc6d4\uac00 90\uba85 \uc911 72\uba85 \ub9e4\uc218 \uc758\uacac(Strong Buy). \ud3c9\uade0 \ubaa9\ud45c\uac00 $319 (\ud604\uc7ac\uac00 \ub300\ube44 +11% \uc0c1\uc2b9\uc5ec\ub825). \uc0c1\uc2b9 \ucd94\uc138 \ub0b4 \uc870\uc815 \uad6c\uac04\uc73c\ub85c \ubd84\ud560 \ub9e4\uc218 \uc811\uadfc \uad8c\uc7a5.",
+    "analyst_data": {
+      "buy_count": 72,
+      "hold_count": 15,
+      "sell_count": 3,
+      "target_low": 237.0,
+      "target_mean": 318.64285,
+      "target_high": 350.0,
+      "news": [
+        {
+          "title": "",
+          "publisher": ""
+        },
+        {
+          "title": "",
+          "publisher": ""
+        }
+      ]
+    },
+    "market_regime": "neutral"
   }
 }
